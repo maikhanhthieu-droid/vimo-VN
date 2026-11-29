@@ -37,7 +37,7 @@
     "id": "fx_market_usd_vnd",
     "group": "financial",
     "name": "USD/VND thị trường",
-    "value": 25839.82,
+    "value": 25831.46,
     "unit": "VND/USD",
     "change_label": "daily · AUTO · OK",
     "direction": "flat",
@@ -48,7 +48,7 @@
     "schedule": "daily",
     "health": "OK",
     "vip": false,
-    "updated_at": "Sat, 28 Nov 2026 00:02:31 +0000"
+    "updated_at": "Sun, 29 Nov 2026 00:02:31 +0000"
   },
   {
     "id": "stock_market",
@@ -88,7 +88,7 @@
     "id": "gold_world",
     "group": "financial",
     "name": "Vàng thế giới",
-    "value": 3639.6001,
+    "value": 3668.5,
     "unit": "USD/oz",
     "change_label": "daily · AUTO · OK",
     "direction": "flat",

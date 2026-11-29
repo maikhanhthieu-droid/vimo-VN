@@ -248,16 +248,16 @@
     "key": "fx_market_usd_vnd",
     "name_vi": "USD/VND thị trường",
     "current": {
-      "value": 25839.82,
+      "value": 25831.46,
       "unit": "VND/USD",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "source": "Open ER API",
       "source_url": "https://open.er-api.com/"
     },
     "previous": {
-      "date": "2026-11-27",
-      "bucket": "2026-11-27",
-      "value": 25812.62,
+      "date": "2026-11-28",
+      "bucket": "2026-11-28",
+      "value": 25839.82,
       "unit": "VND/USD",
       "source": "Open ER API",
       "source_url": "https://open.er-api.com/",
@@ -266,31 +266,31 @@
       "forecast_definition_id": "market_vnd_usd"
     },
     "change": {
-      "absolute": 27.2,
-      "percent": 0.1054,
-      "direction": "up"
+      "absolute": -8.36,
+      "percent": -0.0324,
+      "direction": "down"
     },
     "forecast_1m": {
-      "value": 26022.0,
-      "low": 25505.0,
-      "high": 26538.0,
-      "as_of": "2026-12-28",
+      "value": 25924.0,
+      "low": 25407.0,
+      "high": 26441.0,
+      "as_of": "2026-12-29",
       "probability_bands": [
         {
-          "low": 25505.0,
-          "high": 25849.0,
+          "low": 25407.0,
+          "high": 25752.0,
           "probability": 31.3,
           "rank": 2
         },
         {
-          "low": 25849.0,
-          "high": 26194.0,
+          "low": 25752.0,
+          "high": 26096.0,
           "probability": 37.4,
           "rank": 1
         },
         {
-          "low": 26194.0,
-          "high": 26538.0,
+          "low": 26096.0,
+          "high": 26441.0,
           "probability": 31.3,
           "rank": 3
         }
@@ -301,26 +301,26 @@
       "probability_calibrated": false
     },
     "forecast_3m": {
-      "value": 26222.0,
-      "low": 25395.0,
-      "high": 27049.0,
+      "value": 26026.0,
+      "low": 25199.0,
+      "high": 26852.0,
       "as_of": "2027-02-28",
       "probability_bands": [
         {
-          "low": 25395.0,
-          "high": 25946.0,
+          "low": 25199.0,
+          "high": 25750.0,
           "probability": 31.3,
           "rank": 2
         },
         {
-          "low": 25946.0,
-          "high": 26498.0,
+          "low": 25750.0,
+          "high": 26301.0,
           "probability": 37.4,
           "rank": 1
         },
         {
-          "low": 26498.0,
-          "high": 27049.0,
+          "low": 26301.0,
+          "high": 26852.0,
           "probability": 31.3,
           "rank": 3
         }
@@ -337,17 +337,17 @@
         "input_provider": "Open ER API",
         "source_kind": "local_observed_history",
         "source_url": "https://open.er-api.com/",
-        "as_of": "2026-11-28",
+        "as_of": "2026-11-29",
         "forecast_1m": {
-          "value": 26022.0,
-          "low": 25505.0,
-          "high": 26538.0,
-          "as_of": "2026-12-28"
+          "value": 25924.0,
+          "low": 25407.0,
+          "high": 26441.0,
+          "as_of": "2026-12-29"
         },
         "forecast_3m": {
-          "value": 26222.0,
-          "low": 25395.0,
-          "high": 27049.0,
+          "value": 26026.0,
+          "low": 25199.0,
+          "high": 26852.0,
           "as_of": "2027-02-28"
         },
         "observations": 6,
@@ -360,7 +360,7 @@
     "gemini_assisted": false,
     "gemini_input_id": null,
     "gemini_grounding_status": null,
-    "reason_short": "Giá trị tăng 27.2 VND/USD so với kỳ 2026-11-27. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+    "reason_short": "Giá trị giảm 8.36 VND/USD so với kỳ 2026-11-28. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
     "ai_context_unverified": null,
     "confidence": "LOW",
     "method": "Kịch bản xu hướng giảm chấn từ 6 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -460,7 +460,7 @@
         "source_kind": "observed_history",
         "source_url": "https://trading.vietcap.com.vn/",
         "as_of": "2026-11-27",
-        "fetched_at": "2026-11-28T08:09:20.879250+00:00",
+        "fetched_at": "2026-11-29T07:44:40.325404+00:00",
         "cache_status": "live",
         "cache_age_days": 0,
         "forecast_1m": {
@@ -619,7 +619,7 @@
     "key": "gold_world",
     "name_vi": "Vàng thế giới",
     "current": {
-      "value": 3639.6001,
+      "value": 3668.5,
       "unit": "USD/oz",
       "date": "2026-11-27",
       "source": "Yahoo Finance",
@@ -637,32 +637,32 @@
       "forecast_definition_id": "world_gold_usd_oz"
     },
     "change": {
-      "absolute": 46.3001,
-      "percent": 1.2885,
+      "absolute": 75.2,
+      "percent": 2.0928,
       "direction": "up"
     },
     "forecast_1m": {
-      "value": 3906.0,
-      "low": 3833.0,
-      "high": 3979.0,
+      "value": 3997.0,
+      "low": 3923.0,
+      "high": 4070.0,
       "as_of": "2026-12-27",
       "probability_bands": [
         {
-          "low": 3833.0,
-          "high": 3882.0,
-          "probability": 31.6,
+          "low": 3923.0,
+          "high": 3972.0,
+          "probability": 31.3,
           "rank": 2
         },
         {
-          "low": 3882.0,
-          "high": 3930.0,
-          "probability": 36.8,
+          "low": 3972.0,
+          "high": 4021.0,
+          "probability": 37.4,
           "rank": 1
         },
         {
-          "low": 3930.0,
-          "high": 3979.0,
-          "probability": 31.6,
+          "low": 4021.0,
+          "high": 4070.0,
+          "probability": 31.3,
           "rank": 3
         }
       ],
@@ -672,28 +672,28 @@
       "probability_calibrated": false
     },
     "forecast_3m": {
-      "value": 4199.0,
-      "low": 4082.0,
-      "high": 4315.0,
+      "value": 4357.0,
+      "low": 4240.0,
+      "high": 4475.0,
       "as_of": "2027-02-27",
       "probability_bands": [
         {
-          "low": 4082.0,
-          "high": 4160.0,
-          "probability": 31.4,
-          "rank": 3
+          "low": 4240.0,
+          "high": 4318.0,
+          "probability": 31.2,
+          "rank": 2
         },
         {
-          "low": 4160.0,
-          "high": 4237.0,
-          "probability": 37.1,
+          "low": 4318.0,
+          "high": 4397.0,
+          "probability": 37.7,
           "rank": 1
         },
         {
-          "low": 4237.0,
-          "high": 4315.0,
-          "probability": 31.5,
-          "rank": 2
+          "low": 4397.0,
+          "high": 4475.0,
+          "probability": 31.1,
+          "rank": 3
         }
       ],
       "probability_kind": "heuristic_scenario_weight",
@@ -710,15 +710,15 @@
         "source_url": "https://finance.yahoo.com/quote/GC%3DF",
         "as_of": "2026-11-27",
         "forecast_1m": {
-          "value": 3906.0,
-          "low": 3833.0,
-          "high": 3979.0,
+          "value": 3997.0,
+          "low": 3923.0,
+          "high": 4070.0,
           "as_of": "2026-12-27"
         },
         "forecast_3m": {
-          "value": 4199.0,
-          "low": 4082.0,
-          "high": 4315.0,
+          "value": 4357.0,
+          "low": 4240.0,
+          "high": 4475.0,
           "as_of": "2027-02-27"
         },
         "observations": 6,
@@ -731,7 +731,7 @@
     "gemini_assisted": false,
     "gemini_input_id": null,
     "gemini_grounding_status": null,
-    "reason_short": "Giá trị tăng 46.3001 USD/oz so với kỳ 2026-11-26. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+    "reason_short": "Giá trị tăng 75.2 USD/oz so với kỳ 2026-11-26. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
     "ai_context_unverified": null,
     "confidence": "LOW",
     "method": "Kịch bản xu hướng giảm chấn từ 6 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -1282,8 +1282,8 @@
         "provider": "EIA STEO",
         "source_kind": "official_forecast",
         "source_url": "https://www.eia.gov/outlooks/steo/",
-        "as_of": "2026-11-28",
-        "fetched_at": "2026-11-28T08:09:20.879250+00:00",
+        "as_of": "2026-11-29",
+        "fetched_at": "2026-11-29T07:44:40.325404+00:00",
         "cache_status": "live",
         "forecast_1m": {
           "value": 92.0,
