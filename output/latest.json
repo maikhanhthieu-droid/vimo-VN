@@ -1,8 +1,8 @@
 {
   "project": "vimo-VN",
   "status": "ok",
-  "generated_at_utc": "2026-11-29T07:44:40.325404+00:00",
-  "generated_at_bkk": "2026-11-29T14:44:40.325404+07:00",
+  "generated_at_utc": "2026-11-30T08:45:26.660397+00:00",
+  "generated_at_bkk": "2026-11-30T15:45:26.660397+07:00",
   "coverage": {
     "available_cards": 41,
     "total_cards": 41,
@@ -19,7 +19,7 @@
   "gemini_analysis": {
     "status": "waiting_for_api_key",
     "model": "gemini-3.6-flash",
-    "generated_at": "2026-11-29T07:44:40.325404+00:00",
+    "generated_at": "2026-11-30T08:45:26.660397+00:00",
     "event_count": 21,
     "forecast_scenario_count": 0,
     "api_url": "api/gemini_analysis.json"
@@ -274,16 +274,16 @@
       "key": "fx_market_usd_vnd",
       "name_vi": "USD/VND thị trường",
       "current": {
-        "value": 25831.46,
+        "value": 25828.82,
         "unit": "VND/USD",
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/"
       },
       "previous": {
-        "date": "2026-11-28",
-        "bucket": "2026-11-28",
-        "value": 25839.82,
+        "date": "2026-11-29",
+        "bucket": "2026-11-29",
+        "value": 25831.46,
         "unit": "VND/USD",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/",
@@ -292,31 +292,31 @@
         "forecast_definition_id": "market_vnd_usd"
       },
       "change": {
-        "absolute": -8.36,
-        "percent": -0.0324,
+        "absolute": -2.64,
+        "percent": -0.0102,
         "direction": "down"
       },
       "forecast_1m": {
-        "value": 25924.0,
-        "low": 25407.0,
-        "high": 26441.0,
-        "as_of": "2026-12-29",
+        "value": 26017.0,
+        "low": 25501.0,
+        "high": 26534.0,
+        "as_of": "2026-12-30",
         "probability_bands": [
           {
-            "low": 25407.0,
-            "high": 25752.0,
+            "low": 25501.0,
+            "high": 25845.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 25752.0,
-            "high": 26096.0,
+            "low": 25845.0,
+            "high": 26190.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 26096.0,
-            "high": 26441.0,
+            "low": 26190.0,
+            "high": 26534.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -327,26 +327,26 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 26026.0,
-        "low": 25199.0,
-        "high": 26852.0,
+        "value": 26225.0,
+        "low": 25398.0,
+        "high": 27051.0,
         "as_of": "2027-02-28",
         "probability_bands": [
           {
-            "low": 25199.0,
-            "high": 25750.0,
+            "low": 25398.0,
+            "high": 25949.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 25750.0,
-            "high": 26301.0,
+            "low": 25949.0,
+            "high": 26500.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 26301.0,
-            "high": 26852.0,
+            "low": 26500.0,
+            "high": 27051.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -363,17 +363,17 @@
           "input_provider": "Open ER API",
           "source_kind": "local_observed_history",
           "source_url": "https://open.er-api.com/",
-          "as_of": "2026-11-29",
+          "as_of": "2026-11-30",
           "forecast_1m": {
-            "value": 25924.0,
-            "low": 25407.0,
-            "high": 26441.0,
-            "as_of": "2026-12-29"
+            "value": 26017.0,
+            "low": 25501.0,
+            "high": 26534.0,
+            "as_of": "2026-12-30"
           },
           "forecast_3m": {
-            "value": 26026.0,
-            "low": 25199.0,
-            "high": 26852.0,
+            "value": 26225.0,
+            "low": 25398.0,
+            "high": 27051.0,
             "as_of": "2027-02-28"
           },
           "observations": 6,
@@ -386,7 +386,7 @@
       "gemini_assisted": false,
       "gemini_input_id": null,
       "gemini_grounding_status": null,
-      "reason_short": "Giá trị giảm 8.36 VND/USD so với kỳ 2026-11-28. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+      "reason_short": "Giá trị giảm 2.64 VND/USD so với kỳ 2026-11-29. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
       "ai_context_unverified": null,
       "confidence": "LOW",
       "method": "Kịch bản xu hướng giảm chấn từ 6 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -397,16 +397,16 @@
       "key": "stock_market",
       "name_vi": "VN-Index",
       "current": {
-        "value": 1653.9,
+        "value": 1652.64,
         "unit": "điểm",
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "source": "Vietcap",
         "source_url": "https://trading.vietcap.com.vn/"
       },
       "previous": {
-        "date": "2026-11-26",
-        "bucket": "2026-11-26",
-        "value": 1629.68,
+        "date": "2026-11-27",
+        "bucket": "2026-11-27",
+        "value": 1653.9,
         "unit": "điểm",
         "source": "Vietcap",
         "source_url": "https://trading.vietcap.com.vn/",
@@ -415,32 +415,32 @@
         "forecast_definition_id": "vnindex_close"
       },
       "change": {
-        "absolute": 24.22,
-        "percent": 1.4862,
-        "direction": "up"
+        "absolute": -1.26,
+        "percent": -0.0762,
+        "direction": "down"
       },
       "forecast_1m": {
-        "value": 1649.0,
-        "low": 1587.0,
-        "high": 1715.0,
-        "as_of": "2026-12-27",
+        "value": 1648.0,
+        "low": 1585.0,
+        "high": 1713.0,
+        "as_of": "2026-12-30",
         "probability_bands": [
           {
-            "low": 1587.0,
-            "high": 1630.0,
-            "probability": 31.0,
+            "low": 1585.0,
+            "high": 1628.0,
+            "probability": 30.9,
             "rank": 2
           },
           {
-            "low": 1630.0,
-            "high": 1672.0,
+            "low": 1628.0,
+            "high": 1670.0,
             "probability": 38.3,
             "rank": 1
           },
           {
-            "low": 1672.0,
-            "high": 1715.0,
-            "probability": 30.7,
+            "low": 1670.0,
+            "high": 1713.0,
+            "probability": 30.8,
             "rank": 3
           }
         ],
@@ -450,27 +450,27 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 1646.0,
-        "low": 1539.0,
-        "high": 1761.0,
-        "as_of": "2027-02-27",
+        "value": 1645.0,
+        "low": 1538.0,
+        "high": 1758.0,
+        "as_of": "2027-02-28",
         "probability_bands": [
           {
-            "low": 1539.0,
-            "high": 1613.0,
-            "probability": 30.8,
+            "low": 1538.0,
+            "high": 1611.0,
+            "probability": 30.5,
             "rank": 2
           },
           {
-            "low": 1613.0,
-            "high": 1687.0,
-            "probability": 38.8,
+            "low": 1611.0,
+            "high": 1685.0,
+            "probability": 39.3,
             "rank": 1
           },
           {
-            "low": 1687.0,
-            "high": 1761.0,
-            "probability": 30.4,
+            "low": 1685.0,
+            "high": 1758.0,
+            "probability": 30.2,
             "rank": 3
           }
         ],
@@ -485,24 +485,24 @@
           "provider": "Vietcap",
           "source_kind": "observed_history",
           "source_url": "https://trading.vietcap.com.vn/",
-          "as_of": "2026-11-27",
-          "fetched_at": "2026-11-29T07:44:40.325404+00:00",
+          "as_of": "2026-11-30",
+          "fetched_at": "2026-11-30T08:45:26.660397+00:00",
           "cache_status": "live",
           "cache_age_days": 0,
           "forecast_1m": {
-            "value": 1649.0,
-            "low": 1587.0,
-            "high": 1715.0,
-            "as_of": "2026-12-27"
+            "value": 1648.0,
+            "low": 1585.0,
+            "high": 1713.0,
+            "as_of": "2026-12-30"
           },
           "forecast_3m": {
-            "value": 1646.0,
-            "low": 1539.0,
-            "high": 1761.0,
-            "as_of": "2027-02-27"
+            "value": 1645.0,
+            "low": 1538.0,
+            "high": 1758.0,
+            "as_of": "2027-02-28"
           },
           "observations": 180,
-          "span_days": 260,
+          "span_days": 262,
           "method": "Damped robust median-slope projection from dated API history.",
           "official": false
         }
@@ -511,7 +511,7 @@
       "gemini_assisted": false,
       "gemini_input_id": null,
       "gemini_grounding_status": null,
-      "reason_short": "Giá trị tăng 24.22 điểm so với kỳ 2026-11-26. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+      "reason_short": "Giá trị giảm 1.26 điểm so với kỳ 2026-11-27. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
       "ai_context_unverified": null,
       "confidence": "LOW",
       "method": "Ngoại suy giảm chấn từ một nguồn API có lịch sử đủ dài; chưa có nguồn độc lập để xác nhận.",
@@ -645,16 +645,16 @@
       "key": "gold_world",
       "name_vi": "Vàng thế giới",
       "current": {
-        "value": 3668.5,
+        "value": 3680.6001,
         "unit": "USD/oz",
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/GC%3DF"
       },
       "previous": {
-        "date": "2026-11-26",
-        "bucket": "2026-11-26",
-        "value": 3593.3,
+        "date": "2026-11-27",
+        "bucket": "2026-11-27",
+        "value": 3668.5,
         "unit": "USD/oz",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/GC%3DF",
@@ -663,31 +663,31 @@
         "forecast_definition_id": "world_gold_usd_oz"
       },
       "change": {
-        "absolute": 75.2,
-        "percent": 2.0928,
+        "absolute": 12.1001,
+        "percent": 0.3298,
         "direction": "up"
       },
       "forecast_1m": {
-        "value": 3997.0,
-        "low": 3923.0,
-        "high": 4070.0,
-        "as_of": "2026-12-27",
+        "value": 3797.0,
+        "low": 3723.0,
+        "high": 3870.0,
+        "as_of": "2026-12-30",
         "probability_bands": [
           {
-            "low": 3923.0,
-            "high": 3972.0,
+            "low": 3723.0,
+            "high": 3772.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 3972.0,
-            "high": 4021.0,
+            "low": 3772.0,
+            "high": 3821.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 4021.0,
-            "high": 4070.0,
+            "low": 3821.0,
+            "high": 3870.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -698,27 +698,27 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 4357.0,
-        "low": 4240.0,
-        "high": 4475.0,
-        "as_of": "2027-02-27",
+        "value": 3924.0,
+        "low": 3806.0,
+        "high": 4042.0,
+        "as_of": "2027-02-28",
         "probability_bands": [
           {
-            "low": 4240.0,
-            "high": 4318.0,
-            "probability": 31.2,
+            "low": 3806.0,
+            "high": 3885.0,
+            "probability": 31.5,
             "rank": 2
           },
           {
-            "low": 4318.0,
-            "high": 4397.0,
-            "probability": 37.7,
+            "low": 3885.0,
+            "high": 3963.0,
+            "probability": 37.0,
             "rank": 1
           },
           {
-            "low": 4397.0,
-            "high": 4475.0,
-            "probability": 31.1,
+            "low": 3963.0,
+            "high": 4042.0,
+            "probability": 31.5,
             "rank": 3
           }
         ],
@@ -734,18 +734,18 @@
           "input_provider": "Yahoo Finance",
           "source_kind": "local_observed_history",
           "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "forecast_1m": {
-            "value": 3997.0,
-            "low": 3923.0,
-            "high": 4070.0,
-            "as_of": "2026-12-27"
+            "value": 3797.0,
+            "low": 3723.0,
+            "high": 3870.0,
+            "as_of": "2026-12-30"
           },
           "forecast_3m": {
-            "value": 4357.0,
-            "low": 4240.0,
-            "high": 4475.0,
-            "as_of": "2027-02-27"
+            "value": 3924.0,
+            "low": 3806.0,
+            "high": 4042.0,
+            "as_of": "2027-02-28"
           },
           "observations": 6,
           "span_days": 7,
@@ -757,7 +757,7 @@
       "gemini_assisted": false,
       "gemini_input_id": null,
       "gemini_grounding_status": null,
-      "reason_short": "Giá trị tăng 75.2 USD/oz so với kỳ 2026-11-26. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+      "reason_short": "Giá trị tăng 12.1001 USD/oz so với kỳ 2026-11-27. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
       "ai_context_unverified": null,
       "confidence": "LOW",
       "method": "Kịch bản xu hướng giảm chấn từ 6 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -948,16 +948,16 @@
       "key": "dxy",
       "name_vi": "DXY",
       "current": {
-        "value": 104.01,
+        "value": 104.176,
         "unit": "điểm",
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB"
       },
       "previous": {
-        "date": "2026-11-26",
-        "bucket": "2026-11-26",
-        "value": 103.753,
+        "date": "2026-11-27",
+        "bucket": "2026-11-27",
+        "value": 104.01,
         "unit": "điểm",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
@@ -966,32 +966,32 @@
         "forecast_definition_id": "dxy_index"
       },
       "change": {
-        "absolute": 0.257,
-        "percent": 0.2477,
+        "absolute": 0.166,
+        "percent": 0.1596,
         "direction": "up"
       },
       "forecast_1m": {
-        "value": 104.4,
-        "low": 102.4,
-        "high": 106.5,
-        "as_of": "2026-12-27",
+        "value": 105.4,
+        "low": 103.3,
+        "high": 107.5,
+        "as_of": "2026-12-30",
         "probability_bands": [
           {
-            "low": 102.4,
-            "high": 103.8,
-            "probability": 32.3,
+            "low": 103.3,
+            "high": 104.7,
+            "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 103.8,
-            "high": 105.1,
-            "probability": 35.6,
+            "low": 104.7,
+            "high": 106.1,
+            "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 105.1,
-            "high": 106.5,
-            "probability": 32.1,
+            "low": 106.1,
+            "high": 107.5,
+            "probability": 31.3,
             "rank": 3
           }
         ],
@@ -1001,27 +1001,27 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 104.9,
-        "low": 101.6,
-        "high": 108.2,
-        "as_of": "2027-02-27",
+        "value": 106.7,
+        "low": 103.4,
+        "high": 110.1,
+        "as_of": "2027-02-28",
         "probability_bands": [
           {
-            "low": 101.6,
-            "high": 103.8,
-            "probability": 31.3,
+            "low": 103.4,
+            "high": 105.6,
+            "probability": 30.8,
             "rank": 2
           },
           {
-            "low": 103.8,
-            "high": 106.0,
-            "probability": 37.4,
+            "low": 105.6,
+            "high": 107.9,
+            "probability": 38.5,
             "rank": 1
           },
           {
-            "low": 106.0,
-            "high": 108.2,
-            "probability": 31.3,
+            "low": 107.9,
+            "high": 110.1,
+            "probability": 30.7,
             "rank": 3
           }
         ],
@@ -1037,18 +1037,18 @@
           "input_provider": "Yahoo Finance",
           "source_kind": "local_observed_history",
           "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "forecast_1m": {
-            "value": 104.4,
-            "low": 102.4,
-            "high": 106.5,
-            "as_of": "2026-12-27"
+            "value": 105.4,
+            "low": 103.3,
+            "high": 107.5,
+            "as_of": "2026-12-30"
           },
           "forecast_3m": {
-            "value": 104.9,
-            "low": 101.6,
-            "high": 108.2,
-            "as_of": "2027-02-27"
+            "value": 106.7,
+            "low": 103.4,
+            "high": 110.1,
+            "as_of": "2027-02-28"
           },
           "observations": 6,
           "span_days": 7,
@@ -1060,7 +1060,7 @@
       "gemini_assisted": false,
       "gemini_input_id": null,
       "gemini_grounding_status": null,
-      "reason_short": "Giá trị tăng 0.257 điểm so với kỳ 2026-11-26. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+      "reason_short": "Giá trị tăng 0.166 điểm so với kỳ 2026-11-27. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
       "ai_context_unverified": null,
       "confidence": "LOW",
       "method": "Kịch bản xu hướng giảm chấn từ 6 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -1216,16 +1216,16 @@
       "key": "oil_prices",
       "name_vi": "Giá dầu WTI",
       "current": {
-        "value": 83.08,
+        "value": 83.64,
         "unit": "USD/thùng",
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/CL%3DF"
       },
       "previous": {
-        "date": "2026-11-26",
-        "bucket": "2026-11-26",
-        "value": 83.93,
+        "date": "2026-11-27",
+        "bucket": "2026-11-27",
+        "value": 83.08,
         "unit": "USD/thùng",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/CL%3DF",
@@ -1234,9 +1234,9 @@
         "forecast_definition_id": "wti_usd_barrel"
       },
       "change": {
-        "absolute": -0.85,
-        "percent": -1.0127,
-        "direction": "down"
+        "absolute": 0.56,
+        "percent": 0.674,
+        "direction": "up"
       },
       "forecast_1m": {
         "value": 92.0,
@@ -1308,8 +1308,8 @@
           "provider": "EIA STEO",
           "source_kind": "official_forecast",
           "source_url": "https://www.eia.gov/outlooks/steo/",
-          "as_of": "2026-11-29",
-          "fetched_at": "2026-11-29T07:44:40.325404+00:00",
+          "as_of": "2026-11-30",
+          "fetched_at": "2026-11-30T08:45:26.660397+00:00",
           "cache_status": "live",
           "forecast_1m": {
             "value": 92.0,
@@ -1334,7 +1334,7 @@
       "gemini_assisted": false,
       "gemini_input_id": null,
       "gemini_grounding_status": null,
-      "reason_short": "Giá trị giảm 0.85 USD/thùng so với kỳ 2026-11-26. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+      "reason_short": "Giá trị tăng 0.56 USD/thùng so với kỳ 2026-11-27. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
       "ai_context_unverified": null,
       "confidence": "LOW",
       "method": "Ngoại suy giảm chấn từ một nguồn API có lịch sử đủ dài; chưa có nguồn độc lập để xác nhận.",
@@ -1656,11 +1656,11 @@
       "key": "cpi",
       "name_vi": "CPI",
       "current": {
-        "value": 5.08,
+        "value": 4.37,
         "unit": "% YoY",
         "date": "2026-09-30",
         "source": "NSO",
-        "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/"
+        "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/"
       },
       "previous": {
         "date": "2026-08-31",
@@ -1674,33 +1674,33 @@
         "forecast_definition_id": "cpi_headline_yoy"
       },
       "change": {
-        "absolute": 0.19,
-        "percent": 3.8855,
-        "direction": "up"
+        "absolute": -0.52,
+        "percent": -10.6339,
+        "direction": "down"
       },
       "forecast_1m": {
-        "value": 5.02,
-        "low": 4.91,
-        "high": 5.12,
+        "value": 4.22,
+        "low": 4.04,
+        "high": 4.4,
         "as_of": "2026-10-31",
         "probability_bands": [
           {
-            "low": 4.91,
-            "high": 4.98,
-            "probability": 31.3,
-            "rank": 3
+            "low": 4.04,
+            "high": 4.16,
+            "probability": 31.4,
+            "rank": 2
           },
           {
-            "low": 4.98,
-            "high": 5.05,
-            "probability": 37.1,
+            "low": 4.16,
+            "high": 4.28,
+            "probability": 37.2,
             "rank": 1
           },
           {
-            "low": 5.05,
-            "high": 5.12,
-            "probability": 31.6,
-            "rank": 2
+            "low": 4.28,
+            "high": 4.4,
+            "probability": 31.4,
+            "rank": 3
           }
         ],
         "probability_kind": "heuristic_scenario_weight",
@@ -1709,28 +1709,28 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 4.95,
-        "low": 4.78,
-        "high": 5.11,
+        "value": 4.05,
+        "low": 3.76,
+        "high": 4.34,
         "as_of": "2026-12-31",
         "probability_bands": [
           {
-            "low": 4.78,
-            "high": 4.89,
-            "probability": 31.3,
-            "rank": 3
+            "low": 3.76,
+            "high": 3.95,
+            "probability": 30.8,
+            "rank": 2
           },
           {
-            "low": 4.89,
-            "high": 5.0,
-            "probability": 37.1,
+            "low": 3.95,
+            "high": 4.15,
+            "probability": 38.4,
             "rank": 1
           },
           {
-            "low": 5.0,
-            "high": 5.11,
-            "probability": 31.6,
-            "rank": 2
+            "low": 4.15,
+            "high": 4.34,
+            "probability": 30.8,
+            "rank": 3
           }
         ],
         "probability_kind": "heuristic_scenario_weight",
@@ -1744,18 +1744,18 @@
           "provider": "Mô hình ViMO",
           "input_provider": "NSO",
           "source_kind": "local_observed_history",
-          "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+          "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
           "as_of": "2026-09-30",
           "forecast_1m": {
-            "value": 5.02,
-            "low": 4.91,
-            "high": 5.12,
+            "value": 4.22,
+            "low": 4.04,
+            "high": 4.4,
             "as_of": "2026-10-31"
           },
           "forecast_3m": {
-            "value": 4.95,
-            "low": 4.78,
-            "high": 5.11,
+            "value": 4.05,
+            "low": 3.76,
+            "high": 4.34,
             "as_of": "2026-12-31"
           },
           "observations": 4,
@@ -1768,7 +1768,7 @@
       "gemini_assisted": false,
       "gemini_input_id": null,
       "gemini_grounding_status": null,
-      "reason_short": "Giá trị tăng 0.19 % YoY so với kỳ 2026-08-31. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+      "reason_short": "Giá trị giảm 0.52 % YoY so với kỳ 2026-08-31. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
       "ai_context_unverified": null,
       "confidence": "LOW",
       "method": "Kịch bản xu hướng giảm chấn từ 4 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -1905,7 +1905,7 @@
         "unit": "% YoY",
         "date": "2026-09-30",
         "source": "NSO",
-        "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/"
+        "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/"
       },
       "previous": {
         "date": "2026-08-31",
@@ -1989,7 +1989,7 @@
           "provider": "Mô hình ViMO",
           "input_provider": "NSO",
           "source_kind": "local_observed_history",
-          "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+          "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
           "as_of": "2026-09-30",
           "forecast_1m": {
             "value": 12.69,
@@ -2599,7 +2599,7 @@
         "unit": "tỷ USD (lũy kế kỳ báo cáo)",
         "date": "2026-09-30",
         "source": "NSO",
-        "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/"
+        "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/"
       },
       "previous": {
         "date": "2026-08-31",
@@ -2683,7 +2683,7 @@
           "provider": "Mô hình ViMO",
           "input_provider": "NSO",
           "source_kind": "local_cumulative_history",
-          "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+          "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
           "as_of": "2026-09-30",
           "forecast_1m": {
             "value": 58.02,
@@ -2725,7 +2725,7 @@
         "unit": "% YoY lũy kế kỳ báo cáo",
         "date": "2026-09-30",
         "source": "NSO",
-        "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/"
+        "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/"
       },
       "previous": {
         "date": "2026-06-30",
@@ -2809,7 +2809,7 @@
           "provider": "Mô hình ViMO",
           "input_provider": "NSO",
           "source_kind": "local_observed_history",
-          "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+          "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
           "as_of": "2026-09-30",
           "forecast_1m": {
             "value": 13.67,
@@ -3652,8 +3652,8 @@
     }
   ],
   "macro_strategy": {
-    "stance": "PHÒNG THỦ / HẠN CHẾ TĂNG TỶ TRỌNG",
-    "score": -3,
+    "stance": "NẮM GIỮ / CHỜ XÁC NHẬN",
+    "score": -1,
     "reason_short": "Tín hiệu thuận và bất lợi đang đan xen; chưa đủ cơ sở để nâng tỷ trọng trên diện rộng.",
     "positive_drivers": [
       "IIP tăng 12.3% YoY",
@@ -3661,7 +3661,6 @@
     ],
     "risk_drivers": [
       "Tín dụng tăng thấp 10.89% YTD",
-      "CPI 5.08% YoY tạo áp lực lãi suất",
       "Cán cân thương mại âm 19.42 tỷ USD",
       "Lợi suất Mỹ 10Y 4.936% làm tăng chi phí vốn toàn cầu"
     ],
@@ -3683,8 +3682,8 @@
       "role": "PMI sản xuất do S&P Global công bố",
       "release_lag": "M+1 ngày 1-3",
       "available": true,
-      "checked_at": "2026-11-29T07:45:06.074052+00:00",
-      "bytes": 96117
+      "checked_at": "2026-11-30T08:45:51.920663+00:00",
+      "bytes": 95809
     },
     "nso": {
       "name": "NSO/GSO Việt Nam",
@@ -3692,8 +3691,8 @@
       "role": "CPI, IIP, FDI, bán lẻ, doanh nghiệp, du lịch",
       "release_lag": "M+1 ngày 3-7",
       "available": true,
-      "checked_at": "2026-11-29T07:45:11.329766+00:00",
-      "bytes": 117857
+      "checked_at": "2026-11-30T08:45:56.939571+00:00",
+      "bytes": 117849
     },
     "customs": {
       "name": "Tổng cục Hải quan",
@@ -3701,7 +3700,7 @@
       "role": "Xuất nhập khẩu chính thức",
       "release_lag": "M+1 ngày 10-15",
       "available": false,
-      "checked_at": "2026-11-29T07:46:07.947331+00:00",
+      "checked_at": "2026-11-30T08:46:54.317605+00:00",
       "error": "<urlopen error timed out>"
     },
     "vbma": {
@@ -3710,7 +3709,7 @@
       "role": "Liên ngân hàng, TPCP, TPDN tuần",
       "release_lag": "hàng tuần",
       "available": true,
-      "checked_at": "2026-11-29T07:46:09.547705+00:00",
+      "checked_at": "2026-11-30T08:46:55.816549+00:00",
       "bytes": 40065
     },
     "vnba": {
@@ -3719,8 +3718,8 @@
       "role": "Bản tin tiền tệ tài chính tháng",
       "release_lag": "M+1 ngày 11-13",
       "available": true,
-      "checked_at": "2026-11-29T07:46:11.690714+00:00",
-      "bytes": 224604
+      "checked_at": "2026-11-30T08:46:58.311542+00:00",
+      "bytes": 222027
     },
     "market": {
       "name": "Public market APIs / Vietcap",
@@ -3728,7 +3727,7 @@
       "role": "VN-Index, tỷ giá, vàng, dầu, DXY, US10Y",
       "release_lag": "daily",
       "available": true,
-      "checked_at": "2026-11-29T07:46:12.662731+00:00",
+      "checked_at": "2026-11-30T08:46:59.495904+00:00",
       "bytes": 9231
     }
   },
@@ -3977,17 +3976,6 @@
         }
       ],
       "fx_market_usd_vnd": [
-        {
-          "date": "2026-08-22",
-          "bucket": "2026-08-22",
-          "value": 25959.2,
-          "unit": "VND/USD",
-          "source": "Open ER API",
-          "source_url": "https://open.er-api.com/",
-          "source_quality": "AUTO",
-          "source_note": null,
-          "forecast_definition_id": "market_vnd_usd"
-        },
         {
           "date": "2026-08-23",
           "bucket": "2026-08-23",
@@ -5076,6 +5064,17 @@
           "source_quality": "AUTO",
           "source_note": null,
           "forecast_definition_id": "market_vnd_usd"
+        },
+        {
+          "date": "2026-11-30",
+          "bucket": "2026-11-30",
+          "value": 25828.82,
+          "unit": "VND/USD",
+          "source": "Open ER API",
+          "source_url": "https://open.er-api.com/",
+          "source_quality": "AUTO",
+          "source_note": null,
+          "forecast_definition_id": "market_vnd_usd"
         }
       ],
       "stock_market": [
@@ -6079,6 +6078,17 @@
           "source_quality": "AUTO",
           "source_note": null,
           "forecast_definition_id": "vnindex_close"
+        },
+        {
+          "date": "2026-11-30",
+          "bucket": "2026-11-30",
+          "value": 1652.64,
+          "unit": "điểm",
+          "source": "Vietcap",
+          "source_url": "https://trading.vietcap.com.vn/",
+          "source_quality": "AUTO",
+          "source_note": null,
+          "forecast_definition_id": "vnindex_close"
         }
       ],
       "govt_bond_yield": [
@@ -6291,12 +6301,6 @@
         }
       ],
       "gold_world": [
-        {
-          "date": "2026-07-12",
-          "bucket": "2026-07-12",
-          "value": 4113.7002,
-          "unit": "USD/oz"
-        },
         {
           "date": "2026-07-13",
           "bucket": "2026-07-13",
@@ -7359,6 +7363,17 @@
           "source_quality": "AUTO",
           "source_note": null,
           "forecast_definition_id": "world_gold_usd_oz"
+        },
+        {
+          "date": "2026-11-30",
+          "bucket": "2026-11-30",
+          "value": 3680.6001,
+          "unit": "USD/oz",
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/quote/GC%3DF",
+          "source_quality": "AUTO",
+          "source_note": null,
+          "forecast_definition_id": "world_gold_usd_oz"
         }
       ],
       "credit": [
@@ -7390,7 +7405,7 @@
           "unit": "% YTD",
           "source": "NSO",
           "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-          "source_quality": "AUTO_NSO_PARSE",
+          "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
           "source_note": null,
           "forecast_definition_id": "credit_growth_ytd"
         }
@@ -7422,12 +7437,6 @@
         }
       ],
       "dxy": [
-        {
-          "date": "2026-07-12",
-          "bucket": "2026-07-12",
-          "value": 100.97,
-          "unit": "điểm"
-        },
         {
           "date": "2026-07-13",
           "bucket": "2026-07-13",
@@ -8490,6 +8499,17 @@
           "source_quality": "AUTO",
           "source_note": null,
           "forecast_definition_id": "dxy_index"
+        },
+        {
+          "date": "2026-11-30",
+          "bucket": "2026-11-30",
+          "value": 104.176,
+          "unit": "điểm",
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+          "source_quality": "AUTO",
+          "source_note": null,
+          "forecast_definition_id": "dxy_index"
         }
       ],
       "corporate_bond_issuance": [
@@ -8806,12 +8826,6 @@
         }
       ],
       "oil_prices": [
-        {
-          "date": "2026-07-12",
-          "bucket": "2026-07-12",
-          "value": 71.41,
-          "unit": "USD/thùng"
-        },
         {
           "date": "2026-07-13",
           "bucket": "2026-07-13",
@@ -9868,6 +9882,17 @@
           "date": "2026-11-27",
           "bucket": "2026-11-27",
           "value": 83.08,
+          "unit": "USD/thùng",
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/quote/CL%3DF",
+          "source_quality": "AUTO",
+          "source_note": null,
+          "forecast_definition_id": "wti_usd_barrel"
+        },
+        {
+          "date": "2026-11-30",
+          "bucket": "2026-11-30",
+          "value": 83.64,
           "unit": "USD/thùng",
           "source": "Yahoo Finance",
           "source_url": "https://finance.yahoo.com/quote/CL%3DF",
@@ -11072,10 +11097,10 @@
         {
           "date": "2026-09-30",
           "bucket": "2026-09",
-          "value": 5.08,
+          "value": 4.37,
           "unit": "% YoY",
           "source": "NSO",
-          "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+          "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
           "source_quality": "AUTO_NSO_PARSE",
           "source_note": null,
           "forecast_definition_id": "cpi_headline_yoy"
@@ -11143,7 +11168,7 @@
           "value": 12.3,
           "unit": "% YoY",
           "source": "NSO",
-          "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+          "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
           "source_quality": "AUTO_NSO_PARSE",
           "source_note": null,
           "forecast_definition_id": "iip_ytd_yoy"
@@ -11178,7 +11203,7 @@
           "unit": "tỷ USD (lũy kế kỳ báo cáo)",
           "source": "NSO",
           "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-          "source_quality": "AUTO_NSO_PARSE",
+          "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
           "source_note": "Nhập siêu mang dấu âm; xuất siêu mang dấu dương.",
           "forecast_definition_id": "goods_trade_balance_ytd"
         }
@@ -11212,7 +11237,7 @@
           "unit": "tỷ USD (lũy kế kỳ báo cáo)",
           "source": "NSO",
           "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-          "source_quality": "AUTO_NSO_PARSE",
+          "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
           "source_note": null,
           "forecast_definition_id": "goods_exports_ytd"
         }
@@ -11246,7 +11271,7 @@
           "unit": "tỷ USD (lũy kế kỳ báo cáo)",
           "source": "NSO",
           "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-          "source_quality": "AUTO_NSO_PARSE",
+          "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
           "source_note": null,
           "forecast_definition_id": "goods_imports_ytd"
         }
@@ -11280,7 +11305,7 @@
           "unit": "tỷ USD (lũy kế kỳ báo cáo)",
           "source": "NSO",
           "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-          "source_quality": "AUTO_NSO_PARSE",
+          "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
           "source_note": null,
           "forecast_definition_id": "fdi_disbursed_ytd"
         }
@@ -11324,7 +11349,7 @@
           "value": 50.36,
           "unit": "tỷ USD (lũy kế kỳ báo cáo)",
           "source": "NSO",
-          "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+          "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
           "source_quality": "AUTO_NSO_PARSE",
           "source_note": null,
           "forecast_definition_id": "fdi_registered_ytd"
@@ -11358,7 +11383,7 @@
           "value": 13.4,
           "unit": "% YoY lũy kế kỳ báo cáo",
           "source": "NSO",
-          "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+          "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
           "source_quality": "AUTO_NSO_PARSE",
           "source_note": null,
           "forecast_definition_id": "retail_sales_ytd_yoy"
@@ -11383,7 +11408,7 @@
           "unit": "doanh nghiệp (lũy kế kỳ báo cáo)",
           "source": "NSO",
           "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-          "source_quality": "AUTO_NSO_PARSE",
+          "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
           "source_note": null,
           "forecast_definition_id": "new_businesses_ytd"
         }
@@ -11463,7 +11488,7 @@
           "unit": "% YoY vốn khu vực Nhà nước",
           "source": "NSO",
           "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-          "source_quality": "AUTO_NSO_PARSE",
+          "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
           "source_note": "Tốc độ tăng vốn đầu tư khu vực Nhà nước, không phải tỷ lệ giải ngân kế hoạch.",
           "forecast_definition_id": "state_investment_yoy"
         }
@@ -11497,7 +11522,7 @@
           "unit": "nghìn tỷ VND thu NSNN",
           "source": "NSO",
           "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-          "source_quality": "AUTO_NSO_PARSE",
+          "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
           "source_note": null,
           "forecast_definition_id": "state_budget_revenue_ytd"
         }
@@ -11688,7 +11713,7 @@
       "priority": 3,
       "definition": "Tỷ giá USD sang VND từ API thị trường.",
       "why_it_matters": "USD/VND cho thấy áp lực ngoại hối cập nhật hằng ngày.",
-      "value": 25831.46,
+      "value": 25828.82,
       "unit": "VND/USD",
       "status": "available",
       "signal": "GREEN",
@@ -11696,12 +11721,12 @@
       "source_url": "https://open.er-api.com/",
       "source_quality": "AUTO",
       "source_note": null,
-      "as_of": "Sun, 29 Nov 2026 00:02:31 +0000",
+      "as_of": "Mon, 30 Nov 2026 00:02:32 +0000",
       "frequency": "daily",
       "vip": false,
       "forecast_definition_id": "market_vnd_usd",
       "direction": "flat",
-      "narrative": "USD/VND thị trường hiện có dữ liệu tự động từ Open ER API. Giá trị mới nhất là 25831.46 VND/USD, dùng để theo dõi usd/vnd cho thấy áp lực ngoại hối cập nhật hằng ngày."
+      "narrative": "USD/VND thị trường hiện có dữ liệu tự động từ Open ER API. Giá trị mới nhất là 25828.82 VND/USD, dùng để theo dõi usd/vnd cho thấy áp lực ngoại hối cập nhật hằng ngày."
     },
     {
       "key": "stock_market",
@@ -11711,7 +11736,7 @@
       "priority": 4,
       "definition": "Chỉ số VN-Index.",
       "why_it_matters": "VN-Index là thước đo sentiment tài sản rủi ro nội địa.",
-      "value": 1653.9,
+      "value": 1652.64,
       "unit": "điểm",
       "status": "available",
       "signal": "GREEN",
@@ -11719,12 +11744,12 @@
       "source_url": "https://trading.vietcap.com.vn/",
       "source_quality": "AUTO",
       "source_note": null,
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "frequency": "daily",
       "vip": false,
       "forecast_definition_id": "vnindex_close",
       "direction": "flat",
-      "narrative": "VN-Index hiện có dữ liệu tự động từ Stooq/Yahoo. Giá trị mới nhất là 1653.9 điểm, dùng để theo dõi vn-index là thước đo sentiment tài sản rủi ro nội địa."
+      "narrative": "VN-Index hiện có dữ liệu tự động từ Stooq/Yahoo. Giá trị mới nhất là 1652.64 điểm, dùng để theo dõi vn-index là thước đo sentiment tài sản rủi ro nội địa."
     },
     {
       "key": "govt_bond_yield",
@@ -11757,7 +11782,7 @@
       "priority": 6,
       "definition": "Giá vàng giao ngay quốc tế.",
       "why_it_matters": "Vàng phản ánh phòng thủ rủi ro và kỳ vọng lãi suất.",
-      "value": 3668.5,
+      "value": 3680.6001,
       "unit": "USD/oz",
       "status": "available",
       "signal": "GREEN",
@@ -11765,12 +11790,12 @@
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
       "source_quality": "AUTO",
       "source_note": null,
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "frequency": "daily",
       "vip": false,
       "forecast_definition_id": "world_gold_usd_oz",
       "direction": "flat",
-      "narrative": "Vàng thế giới hiện có dữ liệu tự động từ Metals.live. Giá trị mới nhất là 3668.5 USD/oz, dùng để theo dõi vàng phản ánh phòng thủ rủi ro và kỳ vọng lãi suất."
+      "narrative": "Vàng thế giới hiện có dữ liệu tự động từ Metals.live. Giá trị mới nhất là 3680.6001 USD/oz, dùng để theo dõi vàng phản ánh phòng thủ rủi ro và kỳ vọng lãi suất."
     },
     {
       "key": "credit",
@@ -11786,7 +11811,7 @@
       "signal": "GREEN",
       "source_primary": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "source_note": null,
       "as_of": "2026-09-28",
       "frequency": "monthly",
@@ -11849,7 +11874,7 @@
       "priority": 10,
       "definition": "US Dollar Index.",
       "why_it_matters": "DXY đo áp lực USD toàn cầu lên tỷ giá.",
-      "value": 104.01,
+      "value": 104.176,
       "unit": "điểm",
       "status": "available",
       "signal": "YELLOW",
@@ -11857,12 +11882,12 @@
       "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
       "source_quality": "AUTO",
       "source_note": null,
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "frequency": "daily",
       "vip": false,
       "forecast_definition_id": "dxy_index",
       "direction": "up",
-      "narrative": "DXY hiện có dữ liệu tự động từ Stooq. Giá trị mới nhất là 104.01 điểm, dùng để theo dõi dxy đo áp lực usd toàn cầu lên tỷ giá."
+      "narrative": "DXY hiện có dữ liệu tự động từ Stooq. Giá trị mới nhất là 104.176 điểm, dùng để theo dõi dxy đo áp lực usd toàn cầu lên tỷ giá."
     },
     {
       "key": "corporate_bond_issuance",
@@ -11964,7 +11989,7 @@
       "priority": 3,
       "definition": "Giá dầu WTI.",
       "why_it_matters": "Dầu ảnh hưởng chi phí năng lượng và lạm phát.",
-      "value": 83.08,
+      "value": 83.64,
       "unit": "USD/thùng",
       "status": "available",
       "signal": "YELLOW",
@@ -11972,12 +11997,12 @@
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
       "source_quality": "AUTO",
       "source_note": null,
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "frequency": "daily",
       "vip": false,
       "forecast_definition_id": "wti_usd_barrel",
       "direction": "up",
-      "narrative": "Giá dầu WTI hiện có dữ liệu tự động từ Stooq. Giá trị mới nhất là 83.08 USD/thùng, dùng để theo dõi dầu ảnh hưởng chi phí năng lượng và lạm phát."
+      "narrative": "Giá dầu WTI hiện có dữ liệu tự động từ Stooq. Giá trị mới nhất là 83.64 USD/thùng, dùng để theo dõi dầu ảnh hưởng chi phí năng lượng và lạm phát."
     },
     {
       "key": "geopolitical_risk",
@@ -12148,12 +12173,12 @@
       "priority": 1,
       "definition": "Chỉ số giá tiêu dùng so với cùng kỳ.",
       "why_it_matters": "Lạm phát là biến số nền cho lãi suất, tỷ giá và sức mua.",
-      "value": 5.08,
+      "value": 4.37,
       "unit": "% YoY",
       "status": "available",
-      "signal": "YELLOW",
+      "signal": "GREEN",
       "source_primary": "NSO",
-      "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+      "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
       "source_quality": "AUTO_NSO_PARSE",
       "source_note": null,
       "as_of": "2026-09-30",
@@ -12161,7 +12186,7 @@
       "vip": true,
       "forecast_definition_id": "cpi_headline_yoy",
       "direction": "down",
-      "narrative": "CPI hiện có dữ liệu tự động từ NSO. Giá trị mới nhất là 5.08 % YoY, dùng để theo dõi lạm phát là biến số nền cho lãi suất, tỷ giá và sức mua."
+      "narrative": "CPI hiện có dữ liệu tự động từ NSO. Giá trị mới nhất là 4.37 % YoY, dùng để theo dõi lạm phát là biến số nền cho lãi suất, tỷ giá và sức mua."
     },
     {
       "key": "pmi_manufacturing",
@@ -12199,7 +12224,7 @@
       "status": "available",
       "signal": "GREEN",
       "source_primary": "NSO",
-      "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+      "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
       "source_quality": "AUTO_NSO_PARSE",
       "source_note": null,
       "as_of": "2026-09-30",
@@ -12223,7 +12248,7 @@
       "signal": "GREEN",
       "source_primary": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "source_note": "Nhập siêu mang dấu âm; xuất siêu mang dấu dương.",
       "as_of": "2026-09-30",
       "frequency": "monthly",
@@ -12246,7 +12271,7 @@
       "signal": "GREEN",
       "source_primary": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "source_note": null,
       "as_of": "2026-09-30",
       "frequency": "monthly",
@@ -12269,7 +12294,7 @@
       "signal": "GREEN",
       "source_primary": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "source_note": null,
       "as_of": "2026-09-30",
       "frequency": "monthly",
@@ -12292,7 +12317,7 @@
       "signal": "GREEN",
       "source_primary": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "source_note": null,
       "as_of": "2026-09-30",
       "frequency": "monthly",
@@ -12314,7 +12339,7 @@
       "status": "available",
       "signal": "GREEN",
       "source_primary": "NSO",
-      "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+      "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
       "source_quality": "AUTO_NSO_PARSE",
       "source_note": null,
       "as_of": "2026-09-30",
@@ -12337,7 +12362,7 @@
       "status": "available",
       "signal": "GREEN",
       "source_primary": "NSO",
-      "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+      "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
       "source_quality": "AUTO_NSO_PARSE",
       "source_note": null,
       "as_of": "2026-09-30",
@@ -12361,7 +12386,7 @@
       "signal": "GREEN",
       "source_primary": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "source_note": null,
       "as_of": "2026-09-30",
       "frequency": "monthly",
@@ -12430,7 +12455,7 @@
       "signal": "GREEN",
       "source_primary": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "source_note": "Tốc độ tăng vốn đầu tư khu vực Nhà nước, không phải tỷ lệ giải ngân kế hoạch.",
       "as_of": "2026-09-30",
       "frequency": "monthly",
@@ -12453,7 +12478,7 @@
       "signal": "GREEN",
       "source_primary": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "source_note": null,
       "as_of": "2026-09-30",
       "frequency": "monthly",

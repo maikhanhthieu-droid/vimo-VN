@@ -1,8 +1,8 @@
 {
   "schema_version": "vimo.facts.v1",
   "producer": "maikhanhthieu-droid/vimo-VN",
-  "generated_at": "2026-11-29T07:44:40.325404+00:00",
-  "as_of": "2026-11-27",
+  "generated_at": "2026-11-30T08:45:26.660397+00:00",
+  "as_of": "2026-11-30",
   "facts": [
     {
       "id": "interbank_rate",
@@ -28,10 +28,10 @@
     },
     {
       "id": "fx_market_usd_vnd",
-      "value": 25831.46,
+      "value": 25828.82,
       "unit": "VND/USD",
       "definition": "Tỷ giá USD sang VND từ API thị trường.",
-      "as_of": "Sun, 29 Nov 2026 00:02:31 +0000",
+      "as_of": "Mon, 30 Nov 2026 00:02:32 +0000",
       "source": "Open ER API",
       "source_url": "https://open.er-api.com/",
       "source_quality": "AUTO",
@@ -39,10 +39,10 @@
     },
     {
       "id": "stock_market",
-      "value": 1653.9,
+      "value": 1652.64,
       "unit": "điểm",
       "definition": "Chỉ số VN-Index.",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "source": "Vietcap",
       "source_url": "https://trading.vietcap.com.vn/",
       "source_quality": "AUTO",
@@ -61,10 +61,10 @@
     },
     {
       "id": "gold_world",
-      "value": 3668.5,
+      "value": 3680.6001,
       "unit": "USD/oz",
       "definition": "Giá vàng giao ngay quốc tế.",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
       "source_quality": "AUTO",
@@ -78,7 +78,7 @@
       "as_of": "2026-09-28",
       "source": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "status": "ok"
     },
     {
@@ -105,10 +105,10 @@
     },
     {
       "id": "dxy",
-      "value": 104.01,
+      "value": 104.176,
       "unit": "điểm",
       "definition": "US Dollar Index.",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
       "source_quality": "AUTO",
@@ -160,10 +160,10 @@
     },
     {
       "id": "oil_prices",
-      "value": 83.08,
+      "value": 83.64,
       "unit": "USD/thùng",
       "definition": "Giá dầu WTI.",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
       "source_quality": "AUTO",
@@ -248,12 +248,12 @@
     },
     {
       "id": "cpi",
-      "value": 5.08,
+      "value": 4.37,
       "unit": "% YoY",
       "definition": "Chỉ số giá tiêu dùng so với cùng kỳ.",
       "as_of": "2026-09-30",
       "source": "NSO",
-      "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+      "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
       "source_quality": "AUTO_NSO_PARSE",
       "status": "ok"
     },
@@ -275,7 +275,7 @@
       "definition": "Chỉ số sản xuất công nghiệp.",
       "as_of": "2026-09-30",
       "source": "NSO",
-      "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+      "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
       "source_quality": "AUTO_NSO_PARSE",
       "status": "ok"
     },
@@ -287,7 +287,7 @@
       "as_of": "2026-09-30",
       "source": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "status": "ok"
     },
     {
@@ -298,7 +298,7 @@
       "as_of": "2026-09-30",
       "source": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "status": "ok"
     },
     {
@@ -309,7 +309,7 @@
       "as_of": "2026-09-30",
       "source": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "status": "ok"
     },
     {
@@ -320,7 +320,7 @@
       "as_of": "2026-09-30",
       "source": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "status": "ok"
     },
     {
@@ -330,7 +330,7 @@
       "definition": "Vốn FDI đăng ký mới và điều chỉnh.",
       "as_of": "2026-09-30",
       "source": "NSO",
-      "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+      "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
       "source_quality": "AUTO_NSO_PARSE",
       "status": "ok"
     },
@@ -341,7 +341,7 @@
       "definition": "Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng.",
       "as_of": "2026-09-30",
       "source": "NSO",
-      "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
+      "source_url": "https://www.nso.gov.vn/bai-top/2026/10/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
       "source_quality": "AUTO_NSO_PARSE",
       "status": "ok"
     },
@@ -353,7 +353,7 @@
       "as_of": "2026-09-30",
       "source": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "status": "ok"
     },
     {
@@ -386,7 +386,7 @@
       "as_of": "2026-09-30",
       "source": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "status": "ok"
     },
     {
@@ -397,7 +397,7 @@
       "as_of": "2026-09-30",
       "source": "NSO",
       "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/",
-      "source_quality": "AUTO_NSO_PARSE",
+      "source_quality": "STALE_CACHE_AUTO_NSO_PARSE",
       "status": "ok"
     },
     {
