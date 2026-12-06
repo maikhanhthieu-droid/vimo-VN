@@ -1,8 +1,8 @@
 {
   "project": "vimo-VN",
   "status": "ok",
-  "generated_at_utc": "2026-12-05T08:07:12.667355+00:00",
-  "generated_at_bkk": "2026-12-05T15:07:12.667355+07:00",
+  "generated_at_utc": "2026-12-06T07:52:54.878551+00:00",
+  "generated_at_bkk": "2026-12-06T14:52:54.878551+07:00",
   "coverage": {
     "available_cards": 41,
     "total_cards": 41,
@@ -19,7 +19,7 @@
   "gemini_analysis": {
     "status": "waiting_for_api_key",
     "model": "gemini-3.6-flash",
-    "generated_at": "2026-12-05T08:07:12.667355+00:00",
+    "generated_at": "2026-12-06T07:52:54.878551+00:00",
     "event_count": 21,
     "forecast_scenario_count": 0,
     "api_url": "api/gemini_analysis.json"
@@ -274,16 +274,16 @@
       "key": "fx_market_usd_vnd",
       "name_vi": "USD/VND thị trường",
       "current": {
-        "value": 26075.12,
+        "value": 26073.99,
         "unit": "VND/USD",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/"
       },
       "previous": {
-        "date": "2026-12-04",
-        "bucket": "2026-12-04",
-        "value": 26230.55,
+        "date": "2026-12-05",
+        "bucket": "2026-12-05",
+        "value": 26075.12,
         "unit": "VND/USD",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/",
@@ -292,31 +292,31 @@
         "forecast_definition_id": "market_vnd_usd"
       },
       "change": {
-        "absolute": -155.43,
-        "percent": -0.5926,
+        "absolute": -1.13,
+        "percent": -0.0043,
         "direction": "down"
       },
       "forecast_1m": {
-        "value": 26684.0,
-        "low": 26163.0,
-        "high": 27206.0,
-        "as_of": "2027-01-05",
+        "value": 26687.0,
+        "low": 26165.0,
+        "high": 27208.0,
+        "as_of": "2027-01-06",
         "probability_bands": [
           {
-            "low": 26163.0,
-            "high": 26511.0,
+            "low": 26165.0,
+            "high": 26513.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 26511.0,
-            "high": 26858.0,
+            "low": 26513.0,
+            "high": 26860.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 26858.0,
-            "high": 27206.0,
+            "low": 26860.0,
+            "high": 27208.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -327,26 +327,26 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 27354.0,
-        "low": 26520.0,
-        "high": 28189.0,
-        "as_of": "2027-03-05",
+        "value": 27361.0,
+        "low": 26527.0,
+        "high": 28196.0,
+        "as_of": "2027-03-06",
         "probability_bands": [
           {
-            "low": 26520.0,
-            "high": 27076.0,
+            "low": 26527.0,
+            "high": 27083.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 27076.0,
-            "high": 27633.0,
+            "low": 27083.0,
+            "high": 27640.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 27633.0,
-            "high": 28189.0,
+            "low": 27640.0,
+            "high": 28196.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -363,18 +363,18 @@
           "input_provider": "Open ER API",
           "source_kind": "local_observed_history",
           "source_url": "https://open.er-api.com/",
-          "as_of": "2026-12-05",
+          "as_of": "2026-12-06",
           "forecast_1m": {
-            "value": 26684.0,
-            "low": 26163.0,
-            "high": 27206.0,
-            "as_of": "2027-01-05"
+            "value": 26687.0,
+            "low": 26165.0,
+            "high": 27208.0,
+            "as_of": "2027-01-06"
           },
           "forecast_3m": {
-            "value": 27354.0,
-            "low": 26520.0,
-            "high": 28189.0,
-            "as_of": "2027-03-05"
+            "value": 27361.0,
+            "low": 26527.0,
+            "high": 28196.0,
+            "as_of": "2027-03-06"
           },
           "observations": 6,
           "span_days": 6,
@@ -386,7 +386,7 @@
       "gemini_assisted": false,
       "gemini_input_id": null,
       "gemini_grounding_status": null,
-      "reason_short": "Giá trị giảm 155.43 VND/USD so với kỳ 2026-12-04. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+      "reason_short": "Giá trị giảm 1.13 VND/USD so với kỳ 2026-12-05. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
       "ai_context_unverified": null,
       "confidence": "LOW",
       "method": "Kịch bản xu hướng giảm chấn từ 6 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -486,7 +486,7 @@
           "source_kind": "observed_history",
           "source_url": "https://trading.vietcap.com.vn/",
           "as_of": "2026-12-04",
-          "fetched_at": "2026-12-05T08:07:12.667355+00:00",
+          "fetched_at": "2026-12-06T07:52:54.878551+00:00",
           "cache_status": "live",
           "cache_age_days": 0,
           "forecast_1m": {
@@ -1308,8 +1308,8 @@
           "provider": "EIA STEO",
           "source_kind": "official_forecast",
           "source_url": "https://www.eia.gov/outlooks/steo/",
-          "as_of": "2026-12-05",
-          "fetched_at": "2026-12-05T08:07:12.667355+00:00",
+          "as_of": "2026-12-06",
+          "fetched_at": "2026-12-06T07:52:54.878551+00:00",
           "cache_status": "live",
           "forecast_1m": {
             "value": 91.0,
@@ -3682,7 +3682,7 @@
       "role": "PMI sản xuất do S&P Global công bố",
       "release_lag": "M+1 ngày 1-3",
       "available": true,
-      "checked_at": "2026-12-05T08:07:46.555516+00:00",
+      "checked_at": "2026-12-06T07:53:19.057701+00:00",
       "bytes": 95925
     },
     "nso": {
@@ -3691,8 +3691,8 @@
       "role": "CPI, IIP, FDI, bán lẻ, doanh nghiệp, du lịch",
       "release_lag": "M+1 ngày 3-7",
       "available": true,
-      "checked_at": "2026-12-05T08:07:50.976657+00:00",
-      "bytes": 117892
+      "checked_at": "2026-12-06T07:53:24.359608+00:00",
+      "bytes": 117891
     },
     "customs": {
       "name": "Tổng cục Hải quan",
@@ -3700,7 +3700,7 @@
       "role": "Xuất nhập khẩu chính thức",
       "release_lag": "M+1 ngày 10-15",
       "available": false,
-      "checked_at": "2026-12-05T08:08:46.508984+00:00",
+      "checked_at": "2026-12-06T07:54:22.259322+00:00",
       "error": "<urlopen error timed out>"
     },
     "vbma": {
@@ -3709,7 +3709,7 @@
       "role": "Liên ngân hàng, TPCP, TPDN tuần",
       "release_lag": "hàng tuần",
       "available": true,
-      "checked_at": "2026-12-05T08:08:48.264843+00:00",
+      "checked_at": "2026-12-06T07:54:23.849918+00:00",
       "bytes": 40064
     },
     "vnba": {
@@ -3718,8 +3718,8 @@
       "role": "Bản tin tiền tệ tài chính tháng",
       "release_lag": "M+1 ngày 11-13",
       "available": true,
-      "checked_at": "2026-12-05T08:08:50.665639+00:00",
-      "bytes": 223729
+      "checked_at": "2026-12-06T07:54:26.405684+00:00",
+      "bytes": 225258
     },
     "market": {
       "name": "Public market APIs / Vietcap",
@@ -3727,7 +3727,7 @@
       "role": "VN-Index, tỷ giá, vàng, dầu, DXY, US10Y",
       "release_lag": "daily",
       "available": true,
-      "checked_at": "2026-12-05T08:08:51.976960+00:00",
+      "checked_at": "2026-12-06T07:54:28.034161+00:00",
       "bytes": 9231
     }
   },
@@ -3987,17 +3987,6 @@
         }
       ],
       "fx_market_usd_vnd": [
-        {
-          "date": "2026-08-27",
-          "bucket": "2026-08-27",
-          "value": 26062.21,
-          "unit": "VND/USD",
-          "source": "Open ER API",
-          "source_url": "https://open.er-api.com/",
-          "source_quality": "AUTO",
-          "source_note": null,
-          "forecast_definition_id": "market_vnd_usd"
-        },
         {
           "date": "2026-08-28",
           "bucket": "2026-08-28",
@@ -5080,6 +5069,17 @@
           "date": "2026-12-05",
           "bucket": "2026-12-05",
           "value": 26075.12,
+          "unit": "VND/USD",
+          "source": "Open ER API",
+          "source_url": "https://open.er-api.com/",
+          "source_quality": "AUTO",
+          "source_note": null,
+          "forecast_definition_id": "market_vnd_usd"
+        },
+        {
+          "date": "2026-12-06",
+          "bucket": "2026-12-06",
+          "value": 26073.99,
           "unit": "VND/USD",
           "source": "Open ER API",
           "source_url": "https://open.er-api.com/",
@@ -11855,7 +11855,7 @@
       "priority": 3,
       "definition": "Tỷ giá USD sang VND từ API thị trường.",
       "why_it_matters": "USD/VND cho thấy áp lực ngoại hối cập nhật hằng ngày.",
-      "value": 26075.12,
+      "value": 26073.99,
       "unit": "VND/USD",
       "status": "available",
       "signal": "GREEN",
@@ -11863,12 +11863,12 @@
       "source_url": "https://open.er-api.com/",
       "source_quality": "AUTO",
       "source_note": null,
-      "as_of": "Sat, 05 Dec 2026 00:02:31 +0000",
+      "as_of": "Sun, 06 Dec 2026 00:02:31 +0000",
       "frequency": "daily",
       "vip": false,
       "forecast_definition_id": "market_vnd_usd",
       "direction": "flat",
-      "narrative": "USD/VND thị trường hiện có dữ liệu tự động từ Open ER API. Giá trị mới nhất là 26075.12 VND/USD, dùng để theo dõi usd/vnd cho thấy áp lực ngoại hối cập nhật hằng ngày."
+      "narrative": "USD/VND thị trường hiện có dữ liệu tự động từ Open ER API. Giá trị mới nhất là 26073.99 VND/USD, dùng để theo dõi usd/vnd cho thấy áp lực ngoại hối cập nhật hằng ngày."
     },
     {
       "key": "stock_market",

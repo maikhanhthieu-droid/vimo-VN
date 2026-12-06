@@ -255,17 +255,6 @@
     ],
     "fx_market_usd_vnd": [
       {
-        "date": "2026-08-27",
-        "bucket": "2026-08-27",
-        "value": 26062.21,
-        "unit": "VND/USD",
-        "source": "Open ER API",
-        "source_url": "https://open.er-api.com/",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "market_vnd_usd"
-      },
-      {
         "date": "2026-08-28",
         "bucket": "2026-08-28",
         "value": 26044.82,
@@ -1347,6 +1336,17 @@
         "date": "2026-12-05",
         "bucket": "2026-12-05",
         "value": 26075.12,
+        "unit": "VND/USD",
+        "source": "Open ER API",
+        "source_url": "https://open.er-api.com/",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "market_vnd_usd"
+      },
+      {
+        "date": "2026-12-06",
+        "bucket": "2026-12-06",
+        "value": 26073.99,
         "unit": "VND/USD",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/",

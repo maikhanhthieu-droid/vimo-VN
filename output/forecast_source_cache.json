@@ -727,7 +727,7 @@
             "value": 1659.55
           }
         ],
-        "fetched_at": "2026-12-05T08:07:12.667355+00:00",
+        "fetched_at": "2026-12-06T07:52:54.878551+00:00",
         "cache_status": "live"
       }
     ],
@@ -740,8 +740,8 @@
         "provider": "EIA STEO",
         "source_kind": "official_forecast",
         "source_url": "https://www.eia.gov/outlooks/steo/",
-        "as_of": "2026-12-05",
-        "fetched_at": "2026-12-05T08:07:12.667355+00:00",
+        "as_of": "2026-12-06",
+        "fetched_at": "2026-12-06T07:52:54.878551+00:00",
         "cache_status": "live",
         "forecast_1m": {
           "value": 91.0,
@@ -804,5 +804,5 @@
       "credential_mode": "shared_demo"
     }
   ],
-  "generated_at": "2026-12-05T08:07:12.667355+00:00"
+  "generated_at": "2026-12-06T07:52:54.878551+00:00"
 }
