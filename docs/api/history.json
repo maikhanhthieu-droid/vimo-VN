@@ -255,17 +255,6 @@
     ],
     "fx_market_usd_vnd": [
       {
-        "date": "2026-08-28",
-        "bucket": "2026-08-28",
-        "value": 26044.82,
-        "unit": "VND/USD",
-        "source": "Open ER API",
-        "source_url": "https://open.er-api.com/",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "market_vnd_usd"
-      },
-      {
         "date": "2026-08-29",
         "bucket": "2026-08-29",
         "value": 26056.97,
@@ -1353,6 +1342,17 @@
         "source_quality": "AUTO",
         "source_note": null,
         "forecast_definition_id": "market_vnd_usd"
+      },
+      {
+        "date": "2026-12-07",
+        "bucket": "2026-12-07",
+        "value": 26063.17,
+        "unit": "VND/USD",
+        "source": "Open ER API",
+        "source_url": "https://open.er-api.com/",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "market_vnd_usd"
       }
     ],
     "stock_market": [
@@ -2411,6 +2411,17 @@
         "source_quality": "AUTO",
         "source_note": null,
         "forecast_definition_id": "vnindex_close"
+      },
+      {
+        "date": "2026-12-07",
+        "bucket": "2026-12-07",
+        "value": 1657.8,
+        "unit": "điểm",
+        "source": "Vietcap",
+        "source_url": "https://trading.vietcap.com.vn/",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "vnindex_close"
       }
     ],
     "govt_bond_yield": [
@@ -2634,16 +2645,6 @@
       }
     ],
     "gold_world": [
-      {
-        "date": "2026-07-16",
-        "bucket": "2026-07-16",
-        "value": 3991.5,
-        "unit": "USD/oz",
-        "source": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-        "source_quality": "AUTO",
-        "source_note": null
-      },
       {
         "date": "2026-07-17",
         "bucket": "2026-07-17",
@@ -3722,6 +3723,17 @@
         "source_quality": "AUTO",
         "source_note": null,
         "forecast_definition_id": "world_gold_usd_oz"
+      },
+      {
+        "date": "2026-12-07",
+        "bucket": "2026-12-07",
+        "value": 3815.3999,
+        "unit": "USD/oz",
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/GC%3DF",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "world_gold_usd_oz"
       }
     ],
     "credit": [
@@ -3785,16 +3797,6 @@
       }
     ],
     "dxy": [
-      {
-        "date": "2026-07-16",
-        "bucket": "2026-07-16",
-        "value": 100.748,
-        "unit": "điểm",
-        "source": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-        "source_quality": "AUTO",
-        "source_note": null
-      },
       {
         "date": "2026-07-17",
         "bucket": "2026-07-17",
@@ -4873,6 +4875,17 @@
         "source_quality": "AUTO",
         "source_note": null,
         "forecast_definition_id": "dxy_index"
+      },
+      {
+        "date": "2026-12-07",
+        "bucket": "2026-12-07",
+        "value": 104.755,
+        "unit": "điểm",
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "dxy_index"
       }
     ],
     "corporate_bond_issuance": [
@@ -5200,16 +5213,6 @@
       }
     ],
     "oil_prices": [
-      {
-        "date": "2026-07-16",
-        "bucket": "2026-07-16",
-        "value": 78.95,
-        "unit": "USD/thùng",
-        "source": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com/quote/CL%3DF",
-        "source_quality": "AUTO",
-        "source_note": null
-      },
       {
         "date": "2026-07-17",
         "bucket": "2026-07-17",
@@ -6282,6 +6285,17 @@
         "date": "2026-12-04",
         "bucket": "2026-12-04",
         "value": 83.15,
+        "unit": "USD/thùng",
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/CL%3DF",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "wti_usd_barrel"
+      },
+      {
+        "date": "2026-12-07",
+        "bucket": "2026-12-07",
+        "value": 84.64,
         "unit": "USD/thùng",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/CL%3DF",
