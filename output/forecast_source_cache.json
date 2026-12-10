@@ -728,7 +728,8 @@
           }
         ],
         "fetched_at": "2026-12-09T11:44:32.516971+00:00",
-        "cache_status": "live"
+        "cache_status": "stale",
+        "cache_age_days": 1
       }
     ],
     "gold_world": [],
@@ -740,8 +741,8 @@
         "provider": "EIA STEO",
         "source_kind": "official_forecast",
         "source_url": "https://www.eia.gov/outlooks/steo/",
-        "as_of": "2026-12-09",
-        "fetched_at": "2026-12-09T11:44:32.516971+00:00",
+        "as_of": "2026-12-10",
+        "fetched_at": "2026-12-10T14:38:11.414584+00:00",
         "cache_status": "live",
         "forecast_1m": {
           "value": 85.0,
@@ -779,11 +780,13 @@
     },
     {
       "provider": "Vietcap",
-      "status": "ok",
+      "status": "stale_cache",
       "series": [
         "stock_market"
       ],
-      "errors": {},
+      "errors": {
+        "stock_market": "HTTP_400"
+      },
       "key_required": false
     },
     {
@@ -804,5 +807,5 @@
       "credential_mode": "shared_demo"
     }
   ],
-  "generated_at": "2026-12-09T11:44:32.516971+00:00"
+  "generated_at": "2026-12-10T14:38:11.414584+00:00"
 }
