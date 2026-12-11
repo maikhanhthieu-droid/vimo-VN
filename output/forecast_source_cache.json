@@ -7,14 +7,6 @@
         "source_url": "https://trading.vietcap.com.vn/",
         "points": [
           {
-            "date": "2026-03-24",
-            "value": 1614.77
-          },
-          {
-            "date": "2026-03-25",
-            "value": 1658.19
-          },
-          {
             "date": "2026-03-26",
             "value": 1644.63
           },
@@ -725,11 +717,18 @@
           {
             "date": "2026-12-09",
             "value": 1671.98
+          },
+          {
+            "date": "2026-12-10",
+            "value": 1672.03
+          },
+          {
+            "date": "2026-12-11",
+            "value": 1660.1
           }
         ],
-        "fetched_at": "2026-12-09T11:44:32.516971+00:00",
-        "cache_status": "stale",
-        "cache_age_days": 1
+        "fetched_at": "2026-12-11T15:27:28.057336+00:00",
+        "cache_status": "live"
       }
     ],
     "gold_world": [],
@@ -741,8 +740,8 @@
         "provider": "EIA STEO",
         "source_kind": "official_forecast",
         "source_url": "https://www.eia.gov/outlooks/steo/",
-        "as_of": "2026-12-10",
-        "fetched_at": "2026-12-10T14:38:11.414584+00:00",
+        "as_of": "2026-12-11",
+        "fetched_at": "2026-12-11T15:27:28.057336+00:00",
         "cache_status": "live",
         "forecast_1m": {
           "value": 85.0,
@@ -780,13 +779,11 @@
     },
     {
       "provider": "Vietcap",
-      "status": "stale_cache",
+      "status": "ok",
       "series": [
         "stock_market"
       ],
-      "errors": {
-        "stock_market": "HTTP_400"
-      },
+      "errors": {},
       "key_required": false
     },
     {
@@ -807,5 +804,5 @@
       "credential_mode": "shared_demo"
     }
   ],
-  "generated_at": "2026-12-10T14:38:11.414584+00:00"
+  "generated_at": "2026-12-11T15:27:28.057336+00:00"
 }
