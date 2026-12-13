@@ -1,8 +1,8 @@
 {
   "schema_version": "vimo.forecasts.v1",
   "producer": "maikhanhthieu-droid/vimo-VN",
-  "generated_at": "2026-12-12T14:56:32.667566+00:00",
-  "as_of": "2026-12-12",
+  "generated_at": "2026-12-13T13:38:46.015968+00:00",
+  "as_of": "2026-12-13",
   "status": "ok",
   "horizons": [
     "1_month",
@@ -220,33 +220,33 @@
     {
       "id": "fx_market_usd_vnd",
       "current": {
-        "value": 26085.88,
+        "value": 26075.18,
         "unit": "VND/USD",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/"
       },
       "forecast_1m": {
-        "value": 26154.0,
-        "low": 25632.0,
-        "high": 26676.0,
-        "as_of": "2027-01-12",
+        "value": 26293.0,
+        "low": 25772.0,
+        "high": 26815.0,
+        "as_of": "2027-01-13",
         "probability_bands": [
           {
-            "low": 25632.0,
-            "high": 25980.0,
+            "low": 25772.0,
+            "high": 26120.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 25980.0,
-            "high": 26328.0,
+            "low": 26120.0,
+            "high": 26467.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 26328.0,
-            "high": 26676.0,
+            "low": 26467.0,
+            "high": 26815.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -257,26 +257,26 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 26229.0,
-        "low": 25394.0,
-        "high": 27064.0,
-        "as_of": "2027-03-12",
+        "value": 26533.0,
+        "low": 25698.0,
+        "high": 27367.0,
+        "as_of": "2027-03-13",
         "probability_bands": [
           {
-            "low": 25394.0,
-            "high": 25951.0,
+            "low": 25698.0,
+            "high": 26254.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 25951.0,
-            "high": 26507.0,
+            "low": 26254.0,
+            "high": 26811.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 26507.0,
-            "high": 27064.0,
+            "low": 26811.0,
+            "high": 27367.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -296,18 +296,18 @@
           "input_provider": "Open ER API",
           "source_kind": "local_observed_history",
           "source_url": "https://open.er-api.com/",
-          "as_of": "2026-12-12",
+          "as_of": "2026-12-13",
           "forecast_1m": {
-            "value": 26154.0,
-            "low": 25632.0,
-            "high": 26676.0,
-            "as_of": "2027-01-12"
+            "value": 26293.0,
+            "low": 25772.0,
+            "high": 26815.0,
+            "as_of": "2027-01-13"
           },
           "forecast_3m": {
-            "value": 26229.0,
-            "low": 25394.0,
-            "high": 27064.0,
-            "as_of": "2027-03-12"
+            "value": 26533.0,
+            "low": 25698.0,
+            "high": 27367.0,
+            "as_of": "2027-03-13"
           },
           "observations": 6,
           "span_days": 5,
@@ -400,7 +400,7 @@
           "source_kind": "observed_history",
           "source_url": "https://trading.vietcap.com.vn/",
           "as_of": "2026-12-11",
-          "fetched_at": "2026-12-12T14:56:32.667566+00:00",
+          "fetched_at": "2026-12-13T13:38:46.015968+00:00",
           "cache_status": "live",
           "cache_age_days": 0,
           "forecast_1m": {
@@ -928,8 +928,8 @@
           "provider": "EIA STEO",
           "source_kind": "official_forecast",
           "source_url": "https://www.eia.gov/outlooks/steo/",
-          "as_of": "2026-12-12",
-          "fetched_at": "2026-12-12T14:56:32.667566+00:00",
+          "as_of": "2026-12-13",
+          "fetched_at": "2026-12-13T13:38:46.015968+00:00",
           "cache_status": "live",
           "forecast_1m": {
             "value": 85.0,
