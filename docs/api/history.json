@@ -3778,7 +3778,7 @@
       {
         "date": "2026-12-14",
         "bucket": "2026-12-14",
-        "value": 3713.3,
+        "value": 3708.8999,
         "unit": "USD/oz",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/GC%3DF",
@@ -4935,7 +4935,7 @@
       {
         "date": "2026-12-14",
         "bucket": "2026-12-14",
-        "value": 105.761,
+        "value": 105.813,
         "unit": "điểm",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
@@ -6378,7 +6378,7 @@
       {
         "date": "2026-12-14",
         "bucket": "2026-12-14",
-        "value": 78.33,
+        "value": 78.25,
         "unit": "USD/thùng",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/CL%3DF",

@@ -1,6 +1,6 @@
 {
   "schema_version": "vimo.pine_signals.v1",
-  "generated_at_utc": "2026-12-14T11:45:53.938528+00:00",
+  "generated_at_utc": "2026-12-14T11:56:02.297572+00:00",
   "as_of": "2026-12-14",
   "disclaimer": "Kết quả chạy mô hình chuyển đổi từ 7 Pine Script TradingView trên dữ liệu công khai (Vietcap, HNX, VBMA, US Treasury, Yahoo Finance, TradingView Scanner). Chỉ phục vụ thống kê & lọc tham khảo, không phải khuyến nghị mua/bán.",
   "models": {
@@ -24,7 +24,7 @@
       "spreads": {
         "liquidity_stress": 1.91,
         "curve_10y_2y": 0.705,
-        "vn_us_10y_gap": -0.4,
+        "vn_us_10y_gap": -0.402,
         "long_policy_gap": -0.011,
         "fed_gap": -0.25
       },
@@ -331,7 +331,7 @@
         "inflation": 0.26,
         "monetary": -1.13,
         "growth": -1.76,
-        "external": -0.01,
+        "external": -0.02,
         "curve": 0.2
       },
       "state_confidence": 100.0
@@ -535,9 +535,9 @@
       "system_observed": 46.3,
       "system_state": "THEO DÕI",
       "vn10y_now": 4.489,
-      "us10y_now": 4.889,
-      "dxy_now": 105.76,
-      "vix_now": 23.4,
+      "us10y_now": 4.891,
+      "dxy_now": 105.81,
+      "vix_now": 23.29,
       "channels": [
         {
           "id": "P1",
@@ -552,7 +552,7 @@
         {
           "id": "P2",
           "name": "Đầu dài toàn cầu → VN10Y",
-          "observed_pressure": 42.4,
+          "observed_pressure": 42.7,
           "state": "KHÔNG ĐẠT",
           "observations": 981,
           "lag": 3,
@@ -562,7 +562,7 @@
         {
           "id": "P3",
           "name": "Mức & đường cong toàn cầu→VN10Y",
-          "observed_pressure": 49.5,
+          "observed_pressure": 49.4,
           "state": "KHÔNG ĐẠT",
           "observations": 981,
           "lag": 3,
@@ -572,7 +572,7 @@
         {
           "id": "P4",
           "name": "Yen carry stress → VN10Y",
-          "observed_pressure": 46.9,
+          "observed_pressure": 46.7,
           "state": "THEO DÕI",
           "observations": 981,
           "lag": 0,
@@ -592,7 +592,7 @@
         {
           "id": "P6",
           "name": "Chuỗi Toàn cầu→FX→IB→VN10Y",
-          "observed_pressure": 64.7,
+          "observed_pressure": 65.0,
           "state": "KHÔNG ĐẠT",
           "observations": 981,
           "lag": 1,

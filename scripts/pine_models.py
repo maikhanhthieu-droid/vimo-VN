@@ -95,6 +95,25 @@ def _ema_series(values: list[float | None], length: int) -> list[float | None]:
     return out
 
 
+def _last_percentrank(values: list[float | None], length: int, min_periods: int = 60) -> float | None:
+    if not values or not _is_num(values[-1]):
+        return None
+    win = [float(v) for v in values[-length:] if _is_num(v)]
+    if len(win) < min_periods:
+        return None
+    fcur = float(values[-1])  # type: ignore[arg-type]
+    return 100.0 * sum(1 for x in win if x <= fcur) / len(win)
+
+
+def _last_robust_z(values: list[float | None], length: int, clip: float = 3.0, min_periods: int = 24) -> float | None:
+    if not values or not _is_num(values[-1]):
+        return None
+    win = [float(v) for v in values[-length:] if _is_num(v)]
+    if len(win) < min_periods:
+        return None
+    return _robust_z_from_window(win, float(values[-1]), clip)  # type: ignore[arg-type]
+
+
 def _rolling_percentrank(values: list[float | None], length: int, min_periods: int = 60) -> list[float | None]:
     out: list[float | None] = []
     for i, cur in enumerate(values):
@@ -1037,7 +1056,7 @@ def run_yield_curve_lab_v230(aligned: dict[str, Any]) -> dict[str, Any]:
     else:
         yc_code, yc_label = "YC0", "Trung tính/Hỗn hợp"
 
-    z_tenors = [_rolling_robust_z(arr, 756, 3.0, 60)[last] for arr in (y1, y2, y3, y5, y7, y10)]
+    z_tenors = [_last_robust_z(arr, 756, 3.0, 60) for arr in (y1, y2, y3, y5, y7, y10)]
     z_valid = [float(z) for z in z_tenors if _is_num(z)]
     structure_state = "NA"
     if len(z_valid) >= 4:
@@ -1157,11 +1176,14 @@ def run_index_map_v313e(aligned: dict[str, Any]) -> dict[str, Any]:
     spec_agree = len({b for b in spec_buckets if b is not None})
     spec_agreement = 3 if (spec_agree == 1 and all(b is not None for b in spec_buckets)) else (2 if spec_agree == 2 else 1)
 
-    # Dominant pillar
-    s_liq_now = _rolling_percentrank(liq, 756, 60)[last]
-    s_crv_now = (100.0 - v) if _is_num(v := _rolling_percentrank(crv, 756, 60)[last]) else None
-    s_ext_now = (100.0 - v) if _is_num(v := _rolling_percentrank(ext, 756, 60)[last]) else None
-    s_lng_now = (100.0 - v) if _is_num(v := _rolling_percentrank(lng, 756, 60)[last]) else None
+    # Dominant pillar (only needed at last observation)
+    s_liq_now = _last_percentrank(liq, 756, 60)
+    v_crv = _last_percentrank(crv, 756, 60)
+    v_ext = _last_percentrank(ext, 756, 60)
+    v_lng = _last_percentrank(lng, 756, 60)
+    s_crv_now = (100.0 - v_crv) if _is_num(v_crv) else None
+    s_ext_now = (100.0 - v_ext) if _is_num(v_ext) else None
+    s_lng_now = (100.0 - v_lng) if _is_num(v_lng) else None
     pillars = [
         ("Thanh khoản", s_liq_now),
         ("Đường cong", s_crv_now),
@@ -1312,15 +1334,29 @@ def _ols_oos_channel(
         preds: list[float | None] = [None] * m
         resids: list[float | None] = [None] * m
         betas: list[float | None] = [None] * m
+        # O(m) prefix-sum rolling OLS
+        px = [0.0] * (m + 1)
+        px2 = [0.0] * (m + 1)
+        py = [0.0] * (m + 1)
+        pxy = [0.0] * (m + 1)
+        for k in range(m):
+            xk = xv[k - lag] if k >= lag else 0.0
+            yk = yv[k]
+            px[k + 1] = px[k] + xk
+            px2[k + 1] = px2[k] + xk * xk
+            py[k + 1] = py[k] + yk
+            pxy[k + 1] = pxy[k] + xk * yk
         for t in range(train_win + lag + 1, m):
-            xs = xv[t - train_win - lag : t - lag]
-            ys = yv[t - train_win : t]
-            if len(xs) < train_win:
-                continue
-            mx = statistics.mean(xs)
-            my = statistics.mean(ys)
-            var_x = sum((a - mx) ** 2 for a in xs)
-            beta = sum((a - mx) * (b - my) for a, b in zip(xs, ys)) / var_x if var_x > 1e-12 else 0.0
+            lo = t - train_win
+            sx = px[t] - px[lo]
+            sx2 = px2[t] - px2[lo]
+            sy = py[t] - py[lo]
+            sxy = pxy[t] - pxy[lo]
+            mx = sx / train_win
+            my = sy / train_win
+            var_x = sx2 - sx * mx
+            cov_xy = sxy - sx * my
+            beta = cov_xy / var_x if var_x > 1e-12 else 0.0
             alpha = my - beta * mx
             p = alpha + beta * xv[t - lag]
             preds[t] = p
@@ -1588,7 +1624,15 @@ def run_equity_valuation_filter(
             p50 = s_cls[int(0.50 * (len(s_cls) - 1))]
             p75 = s_cls[int(0.75 * (len(s_cls) - 1))]
             price_avg5 = statistics.mean(closes)
-            price_dev5 = ((fclose - price_avg5) / price_avg5 * 100.0) if price_avg5 > 0 else None
+        else:
+            cached_band = (inputs.get("stock_bands") or {}).get(ticker) or {}
+            if _is_num(cached_band.get("p25")) and _is_num(cached_band.get("p50")) and _is_num(cached_band.get("p75")):
+                p25 = float(cached_band["p25"])
+                p50 = float(cached_band["p50"])
+                p75 = float(cached_band["p75"])
+                price_avg5 = float(cached_band["avg5"]) if _is_num(cached_band.get("avg5")) else None
+        if p25 is not None and p50 is not None and p75 is not None:
+            price_dev5 = ((fclose - price_avg5) / price_avg5 * 100.0) if (price_avg5 and price_avg5 > 0) else None
             band_pos = "DUOI P25" if fclose < p25 else ("P25-P50" if fclose <= p50 else ("P50-P75" if fclose <= p75 else "TREN P75"))
 
         roe = st.get("return_on_equity")

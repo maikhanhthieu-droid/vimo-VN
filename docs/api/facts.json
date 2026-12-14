@@ -1,7 +1,7 @@
 {
   "schema_version": "vimo.facts.v1",
   "producer": "maikhanhthieu-droid/vimo-VN",
-  "generated_at": "2026-12-14T11:45:53.938528+00:00",
+  "generated_at": "2026-12-14T11:56:02.297572+00:00",
   "as_of": "2026-12-14",
   "facts": [
     {
@@ -61,7 +61,7 @@
     },
     {
       "id": "gold_world",
-      "value": 3713.3,
+      "value": 3708.8999,
       "unit": "USD/oz",
       "definition": "Giá vàng giao ngay quốc tế.",
       "as_of": "2026-12-14",
@@ -105,7 +105,7 @@
     },
     {
       "id": "dxy",
-      "value": 105.761,
+      "value": 105.813,
       "unit": "điểm",
       "definition": "US Dollar Index.",
       "as_of": "2026-12-14",
@@ -160,7 +160,7 @@
     },
     {
       "id": "oil_prices",
-      "value": 78.33,
+      "value": 78.25,
       "unit": "USD/thùng",
       "definition": "Giá dầu WTI.",
       "as_of": "2026-12-14",

@@ -23,6 +23,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 SEED_HISTORY_FILE = ROOT / "data" / "pine_macro_history.json"
+EQUITY_CACHE_FILE = ROOT / "data" / "pine_equity_cache.json"
 ROLLING_HISTORY_FILE = ROOT / "output" / "pine_history.json"
 
 USER_AGENT = (
@@ -422,6 +423,7 @@ def collect_pine_inputs(
 ) -> dict[str, Any]:
     """Gather seeded history, rolling cache, and live public API updates."""
     seed = _load_json(SEED_HISTORY_FILE)
+    eq_cache = _load_json(EQUITY_CACHE_FILE)
     rolling = _load_json(ROLLING_HISTORY_FILE)
 
     # 1. Start with seeded multi-year macro & yield history
@@ -440,7 +442,24 @@ def collect_pine_inputs(
         if isinstance(vals, dict)
     }
 
-    index_bars: dict[str, list[dict[str, Any]]] = {}
+    index_bars: dict[str, list[dict[str, Any]]] = {
+        str(sym): list(bars)
+        for sym, bars in (eq_cache.get("index_bars") or {}).items()
+        if isinstance(bars, list)
+    }
+    for sym, bars in (rolling.get("index_bars") or {}).items():
+        if isinstance(bars, list) and bars:
+            merged = {b["date"]: b for b in index_bars.get(str(sym), []) if isinstance(b, dict) and b.get("date")}
+            for b in bars:
+                if isinstance(b, dict) and b.get("date"):
+                    merged[b["date"]] = b
+            index_bars[str(sym)] = [merged[k] for k in sorted(merged)[-1250:]]
+
+    stock_bands: dict[str, dict[str, Any]] = {
+        str(k): dict(v)
+        for k, v in (eq_cache.get("stock_bands") or {}).items()
+        if isinstance(v, dict)
+    }
     yahoo_series: dict[str, dict[str, float]] = {}
     tv_bonds: dict[str, dict[str, Any]] = {}
     tv_global: dict[str, dict[str, Any]] = {}
@@ -449,61 +468,119 @@ def collect_pine_inputs(
 
     if fetch_live:
         all_indices = MARKET_INDICES + SECTOR_INDICES
-        with ThreadPoolExecutor(max_workers=12) as pool:
-            idx_futs = {pool.submit(fetch_vietcap_ohlc, sym, 1250, now): sym for sym in all_indices}
-            yah_futs = {pool.submit(fetch_yahoo_series, ysym, "5y"): k for k, ysym in YAHOO_MACRO_SYMBOLS.items()}
-            tv_bond_fut = pool.submit(
-                fetch_tv_scanner,
-                "bonds",
-                TV_BOND_TICKERS,
-                ["name", "close", "change", "Perf.W", "Perf.1M", "Perf.3M", "Perf.Y"],
-            )
-            tv_glob_fut = pool.submit(
-                fetch_tv_scanner,
-                "global",
-                TV_GLOBAL_TICKERS,
-                ["name", "close", "change", "Perf.W", "Perf.1M", "Perf.3M", "Perf.Y"],
-            )
-            tv_stock_fut = pool.submit(fetch_tv_hose_stocks, 60)
-            ust_fut = pool.submit(fetch_us_treasury_year, now.year)
+        pool = ThreadPoolExecutor(max_workers=10)
+        idx_futs = {
+            pool.submit(
+                fetch_vietcap_ohlc,
+                sym,
+                15 if len(index_bars.get(sym, [])) >= 200 else 1250,
+                now,
+            ): sym
+            for sym in all_indices
+        }
+        yah_futs = {pool.submit(fetch_yahoo_series, ysym, "5y"): k for k, ysym in YAHOO_MACRO_SYMBOLS.items()}
+        tv_bond_fut = pool.submit(
+            fetch_tv_scanner,
+            "bonds",
+            TV_BOND_TICKERS,
+            ["name", "close", "change", "Perf.W", "Perf.1M", "Perf.3M", "Perf.Y"],
+        )
+        tv_glob_fut = pool.submit(
+            fetch_tv_scanner,
+            "global",
+            TV_GLOBAL_TICKERS,
+            ["name", "close", "change", "Perf.W", "Perf.1M", "Perf.3M", "Perf.Y"],
+        )
+        tv_stock_fut = pool.submit(fetch_tv_hose_stocks, 60)
+        ust_fut = pool.submit(fetch_us_treasury_year, now.year)
 
-            # Incremental HNX days after latest seed/rolling date (up to last 10 weekdays)
-            latest_hnx = max(hnx_yields.keys(), default=(now.date() - timedelta(days=14)).isoformat())
-            check_dates: list[date] = []
-            d_cur = max(date.fromisoformat(latest_hnx) + timedelta(days=1), now.date() - timedelta(days=14))
-            while d_cur <= now.date():
-                if d_cur.weekday() < 5:
-                    check_dates.append(d_cur)
-                d_cur += timedelta(days=1)
-            hnx_futs = {pool.submit(fetch_hnx_yield_day, dt): dt.isoformat() for dt in check_dates}
+        # Incremental HNX days after latest seed/rolling date (up to last 5 weekdays)
+        latest_hnx = max(hnx_yields.keys(), default=(now.date() - timedelta(days=7)).isoformat())
+        check_dates: list[date] = []
+        d_cur = max(date.fromisoformat(latest_hnx) + timedelta(days=1), now.date() - timedelta(days=7))
+        while d_cur <= now.date():
+            if d_cur.weekday() < 5:
+                check_dates.append(d_cur)
+            d_cur += timedelta(days=1)
+        hnx_futs = {pool.submit(fetch_hnx_yield_day, dt): dt.isoformat() for dt in check_dates[-5:]}
 
-            for fut, sym in idx_futs.items():
-                bars = fut.result()
-                if bars:
-                    index_bars[sym] = bars
-            for fut, key in yah_futs.items():
-                ser = fut.result()
-                if ser:
-                    yahoo_series[key] = ser
-            tv_bonds = tv_bond_fut.result()
-            tv_global = tv_glob_fut.result()
-            hose_stocks = tv_stock_fut.result()
-            ust_latest = ust_fut.result()
-            us_treasury.update(ust_latest)
-            for fut, dt_iso in hnx_futs.items():
-                res = fut.result()
-                if res:
-                    hnx_yields[dt_iso] = res
+        all_futs = (
+            list(idx_futs) + list(yah_futs) + [tv_bond_fut, tv_glob_fut, tv_stock_fut, ust_fut] + list(hnx_futs)
+        )
+        try:
+            for _ in as_completed(all_futs, timeout=25):
+                pass
+        except TimeoutError:
+            pass
+        finally:
+            pool.shutdown(wait=False, cancel_futures=True)
 
-        # Fetch 5-year price histories for top 60 stocks for VN ValModel Lab price-band placement
-        top_tickers = [str(s.get("name") or "") for s in hose_stocks[:60] if s.get("name")]
-        if top_tickers:
-            with ThreadPoolExecutor(max_workers=12) as pool:
-                sfuts = {pool.submit(fetch_vietcap_ohlc, tk, 1250, now): tk for tk in top_tickers}
-                for fut, tk in sfuts.items():
-                    bars = fut.result()
+        for fut, sym in idx_futs.items():
+            if fut.done() and not fut.cancelled():
+                try:
+                    bars = fut.result(timeout=0)
                     if bars:
-                        stock_bars[tk] = bars
+                        merged = {b["date"]: b for b in index_bars.get(sym, [])}
+                        for b in bars:
+                            merged[b["date"]] = b
+                        index_bars[sym] = [merged[k] for k in sorted(merged)[-1250:]]
+                except Exception:
+                    pass
+        for fut, key in yah_futs.items():
+            if fut.done() and not fut.cancelled():
+                try:
+                    ser = fut.result(timeout=0)
+                    if ser:
+                        yahoo_series[key] = ser
+                except Exception:
+                    pass
+        for target_ref, fut in (("bonds", tv_bond_fut), ("global", tv_glob_fut), ("stocks", tv_stock_fut), ("ust", ust_fut)):
+            if fut.done() and not fut.cancelled():
+                try:
+                    val = fut.result(timeout=0)
+                    if target_ref == "bonds":
+                        tv_bonds = val
+                    elif target_ref == "global":
+                        tv_global = val
+                    elif target_ref == "stocks":
+                        hose_stocks = val
+                    elif target_ref == "ust" and val:
+                        us_treasury.update(val)
+                except Exception:
+                    pass
+        for fut, dt_iso in hnx_futs.items():
+            if fut.done() and not fut.cancelled():
+                try:
+                    res = fut.result(timeout=0)
+                    if res:
+                        hnx_yields[dt_iso] = res
+                except Exception:
+                    pass
+
+        # Only fetch 5Y bars for stocks not already cached in pine_equity_cache.json
+        missing_tickers = [
+            str(s.get("name") or "")
+            for s in hose_stocks[:60]
+            if s.get("name") and str(s.get("name")) not in stock_bands
+        ]
+        if missing_tickers:
+            spool = ThreadPoolExecutor(max_workers=8)
+            sfuts = {spool.submit(fetch_vietcap_ohlc, tk, 1250, now): tk for tk in missing_tickers[:15]}
+            try:
+                for _ in as_completed(sfuts, timeout=15):
+                    pass
+            except TimeoutError:
+                pass
+            finally:
+                spool.shutdown(wait=False, cancel_futures=True)
+            for fut, tk in sfuts.items():
+                if fut.done() and not fut.cancelled():
+                    try:
+                        bars = fut.result(timeout=0)
+                        if bars:
+                            stock_bars[tk] = bars
+                    except Exception:
+                        pass
 
     # Record today's live TradingView snapshots into rolling_series
     today_iso = now.date().isoformat()
@@ -648,4 +725,5 @@ def collect_pine_inputs(
         "tv_global": tv_global,
         "hose_stocks": hose_stocks,
         "stock_bars": stock_bars,
+        "stock_bands": stock_bands,
     }
