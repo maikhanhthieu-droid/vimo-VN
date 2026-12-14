@@ -1,6 +1,6 @@
 {
   "schema_version": "vimo.pine_signals.v1",
-  "generated_at_utc": "2026-12-14T11:56:02.297572+00:00",
+  "generated_at_utc": "2026-12-14T11:57:39.450878+00:00",
   "as_of": "2026-12-14",
   "disclaimer": "Kết quả chạy mô hình chuyển đổi từ 7 Pine Script TradingView trên dữ liệu công khai (Vietcap, HNX, VBMA, US Treasury, Yahoo Finance, TradingView Scanner). Chỉ phục vụ thống kê & lọc tham khảo, không phải khuyến nghị mua/bán.",
   "models": {
@@ -10,29 +10,29 @@
       "subtitle": "Hệ thống cảnh báo vĩ mô 3 lớp & Độ bền học thuật",
       "as_of": "2026-12-14",
       "observations": 1250,
-      "risk_pct": 69.0,
+      "risk_pct": 68.8,
       "bucket": 3,
       "bucket_label": "B3 CAO",
       "macro_regime": "ÁP LỰC CAO / HẠ NHIỆT",
-      "risk_impulse_20d": -28.0,
+      "risk_impulse_20d": -28.2,
       "impulse_label": "GIẢM NHANH",
       "layers": {
         "funding": 94.0,
         "domestic": 11.6,
-        "external": 44.7
+        "external": 44.5
       },
       "spreads": {
         "liquidity_stress": 1.91,
         "curve_10y_2y": 0.705,
-        "vn_us_10y_gap": -0.402,
+        "vn_us_10y_gap": -0.398,
         "long_policy_gap": -0.011,
         "fed_gap": -0.25
       },
       "constraint_index": 85.7,
       "constraint_zone": "RÀNG BUỘC CAO",
       "persistence_score": 60.0,
-      "concordance_score": 32.3,
-      "specification_score": 90.9,
+      "concordance_score": 32.2,
+      "specification_score": 90.5,
       "freshness_score": 100.0,
       "data_quality_score": 100.0,
       "model_reliability": 59.0,
@@ -532,12 +532,12 @@
       "title": "Macro TP VN v8.2.2",
       "subtitle": "Truyền dẫn trái phiếu VN10Y qua 6 kênh P1–P6",
       "as_of": "2026-12-14",
-      "system_observed": 46.3,
+      "system_observed": 46.1,
       "system_state": "THEO DÕI",
       "vn10y_now": 4.489,
-      "us10y_now": 4.891,
-      "dxy_now": 105.81,
-      "vix_now": 23.29,
+      "us10y_now": 4.887,
+      "dxy_now": 105.82,
+      "vix_now": 23.3,
       "channels": [
         {
           "id": "P1",
@@ -552,7 +552,7 @@
         {
           "id": "P2",
           "name": "Đầu dài toàn cầu → VN10Y",
-          "observed_pressure": 42.7,
+          "observed_pressure": 42.1,
           "state": "KHÔNG ĐẠT",
           "observations": 981,
           "lag": 3,
@@ -562,7 +562,7 @@
         {
           "id": "P3",
           "name": "Mức & đường cong toàn cầu→VN10Y",
-          "observed_pressure": 49.4,
+          "observed_pressure": 48.9,
           "state": "KHÔNG ĐẠT",
           "observations": 981,
           "lag": 3,
@@ -572,7 +572,7 @@
         {
           "id": "P4",
           "name": "Yen carry stress → VN10Y",
-          "observed_pressure": 46.7,
+          "observed_pressure": 47.3,
           "state": "THEO DÕI",
           "observations": 981,
           "lag": 0,
@@ -592,7 +592,7 @@
         {
           "id": "P6",
           "name": "Chuỗi Toàn cầu→FX→IB→VN10Y",
-          "observed_pressure": 65.0,
+          "observed_pressure": 64.9,
           "state": "KHÔNG ĐẠT",
           "observations": 981,
           "lag": 1,
