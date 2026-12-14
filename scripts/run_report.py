@@ -32,11 +32,15 @@ try:
         build_forecast_consensus,
         collect_external_forecast_data,
     )
+    from pine_models import evaluate_pine_suite
+    from pine_render import PINE_CSS, render_pine_tab_html
 except ModuleNotFoundError:
     from scripts.forecast_consensus import (
         build_forecast_consensus,
         collect_external_forecast_data,
     )
+    from scripts.pine_models import evaluate_pine_suite
+    from scripts.pine_render import PINE_CSS, render_pine_tab_html
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -3346,6 +3350,11 @@ def build_frontend_api(
     (DOCS_API_DIR / "indicator_memory.json").write_text(json.dumps(memory, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (DOCS_API_DIR / "gemini_analysis.json").write_text(json.dumps(gemini_analysis, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (DOCS_API_DIR / "card_insights.json").write_text(json.dumps(card_insights, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if payload.get("pine_signals") is not None:
+        (DOCS_API_DIR / "pine_signals.json").write_text(
+            json.dumps(payload["pine_signals"], ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
 
 
 def render_html(payload: dict[str, Any]) -> str:
@@ -3431,6 +3440,10 @@ def render_html(payload: dict[str, Any]) -> str:
         <p class="disclaimer">{html.escape(str(strategy.get('disclaimer') or ''))}</p>
       </section>"""
     sections.append(strategy_html)
+
+    pine_tab_btn, pine_section_html, pine_js = render_pine_tab_html(payload.get("pine_signals"))
+    tabs.append(pine_tab_btn)
+    sections.append(pine_section_html)
 
     source_rows = []
     for key, source in payload["source_health"].items():
@@ -3569,6 +3582,7 @@ def render_html(payload: dict[str, Any]) -> str:
     .chart-meta {{ color:#94a3b8; font-size:12px; margin-top:10px; }}
     @media (max-width:720px) {{ .summary {{ grid-template-columns:1fr; }} h1 {{ font-size:23px; }} .detail-grid {{ grid-template-columns:repeat(2,minmax(0,1fr)); }} .driver-grid,.scenario-grid,.probability-grid {{ grid-template-columns:1fr; }} }}
     @media (max-width:480px) {{ .modal {{ padding:0; }} .modal-box {{ min-height:100dvh; max-height:100dvh; border-radius:0; }} .detail-grid {{ grid-template-columns:1fr; }} .probability-row {{ grid-template-columns:1fr auto; gap:6px 10px; }} .probability-track {{ grid-column:1 / -1; grid-row:2; }} }}
+    {PINE_CSS}
   </style>
 </head>
 <body>
@@ -3885,6 +3899,7 @@ def render_html(payload: dict[str, Any]) -> str:
         else if (!event.shiftKey && document.activeElement === last) {{ event.preventDefault(); first.focus(); }}
       }}
     }});
+    {pine_js}
   </script>
 </body>
 </html>
@@ -3924,6 +3939,7 @@ def main() -> None:
         external_forecast_data,
     )
     macro_strategy = build_macro_strategy(cards, gemini_analysis)
+    pine_signals = evaluate_pine_suite(now=now, vimo_cards=cards, vimo_history=history)
     memory_summary = change_memory_summary(memory)
     available = sum(1 for card in cards if card["value"] is not None)
     payload = {
@@ -3954,12 +3970,14 @@ def main() -> None:
         "card_insights": card_insights,
         "forecast_provider_health": external_forecast_data.get("providers", []),
         "macro_strategy": macro_strategy,
+        "pine_signals": pine_signals,
         "source_health": sources,
         "history": history,
         "cards": cards,
     }
 
     (OUTPUT_DIR / "latest.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (OUTPUT_DIR / "pine_signals.json").write_text(json.dumps(pine_signals, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     HISTORY_FILE.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     MEMORY_FILE.write_text(json.dumps(memory, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     GEMINI_ANALYSIS_FILE.write_text(json.dumps(gemini_analysis, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

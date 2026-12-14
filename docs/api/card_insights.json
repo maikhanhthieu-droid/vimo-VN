@@ -248,16 +248,16 @@
     "key": "fx_market_usd_vnd",
     "name_vi": "USD/VND thị trường",
     "current": {
-      "value": 26075.18,
+      "value": 26075.64,
       "unit": "VND/USD",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "source": "Open ER API",
       "source_url": "https://open.er-api.com/"
     },
     "previous": {
-      "date": "2026-12-12",
-      "bucket": "2026-12-12",
-      "value": 26085.88,
+      "date": "2026-12-13",
+      "bucket": "2026-12-13",
+      "value": 26075.18,
       "unit": "VND/USD",
       "source": "Open ER API",
       "source_url": "https://open.er-api.com/",
@@ -266,31 +266,31 @@
       "forecast_definition_id": "market_vnd_usd"
     },
     "change": {
-      "absolute": -10.7,
-      "percent": -0.041,
-      "direction": "down"
+      "absolute": 0.46,
+      "percent": 0.0018,
+      "direction": "up"
     },
     "forecast_1m": {
-      "value": 26293.0,
-      "low": 25772.0,
-      "high": 26815.0,
-      "as_of": "2027-01-13",
+      "value": 26285.0,
+      "low": 25764.0,
+      "high": 26807.0,
+      "as_of": "2027-01-14",
       "probability_bands": [
         {
-          "low": 25772.0,
-          "high": 26120.0,
+          "low": 25764.0,
+          "high": 26112.0,
           "probability": 31.3,
           "rank": 2
         },
         {
-          "low": 26120.0,
-          "high": 26467.0,
+          "low": 26112.0,
+          "high": 26459.0,
           "probability": 37.4,
           "rank": 1
         },
         {
-          "low": 26467.0,
-          "high": 26815.0,
+          "low": 26459.0,
+          "high": 26807.0,
           "probability": 31.3,
           "rank": 3
         }
@@ -301,26 +301,26 @@
       "probability_calibrated": false
     },
     "forecast_3m": {
-      "value": 26533.0,
-      "low": 25698.0,
-      "high": 27367.0,
-      "as_of": "2027-03-13",
+      "value": 26516.0,
+      "low": 25682.0,
+      "high": 27350.0,
+      "as_of": "2027-03-14",
       "probability_bands": [
         {
-          "low": 25698.0,
-          "high": 26254.0,
+          "low": 25682.0,
+          "high": 26238.0,
           "probability": 31.3,
           "rank": 2
         },
         {
-          "low": 26254.0,
-          "high": 26811.0,
+          "low": 26238.0,
+          "high": 26794.0,
           "probability": 37.4,
           "rank": 1
         },
         {
-          "low": 26811.0,
-          "high": 27367.0,
+          "low": 26794.0,
+          "high": 27350.0,
           "probability": 31.3,
           "rank": 3
         }
@@ -337,18 +337,18 @@
         "input_provider": "Open ER API",
         "source_kind": "local_observed_history",
         "source_url": "https://open.er-api.com/",
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "forecast_1m": {
-          "value": 26293.0,
-          "low": 25772.0,
-          "high": 26815.0,
-          "as_of": "2027-01-13"
+          "value": 26285.0,
+          "low": 25764.0,
+          "high": 26807.0,
+          "as_of": "2027-01-14"
         },
         "forecast_3m": {
-          "value": 26533.0,
-          "low": 25698.0,
-          "high": 27367.0,
-          "as_of": "2027-03-13"
+          "value": 26516.0,
+          "low": 25682.0,
+          "high": 27350.0,
+          "as_of": "2027-03-14"
         },
         "observations": 6,
         "span_days": 5,
@@ -360,7 +360,7 @@
     "gemini_assisted": false,
     "gemini_input_id": null,
     "gemini_grounding_status": null,
-    "reason_short": "Giá trị giảm 10.7 VND/USD so với kỳ 2026-12-12. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+    "reason_short": "Giá trị tăng 0.46 VND/USD so với kỳ 2026-12-13. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
     "ai_context_unverified": null,
     "confidence": "LOW",
     "method": "Kịch bản xu hướng giảm chấn từ 6 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -371,16 +371,16 @@
     "key": "stock_market",
     "name_vi": "VN-Index",
     "current": {
-      "value": 1660.1,
+      "value": 1662.02,
       "unit": "điểm",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "Vietcap",
       "source_url": "https://trading.vietcap.com.vn/"
     },
     "previous": {
-      "date": "2026-12-09",
-      "bucket": "2026-12-09",
-      "value": 1671.98,
+      "date": "2026-12-11",
+      "bucket": "2026-12-11",
+      "value": 1660.1,
       "unit": "điểm",
       "source": "Vietcap",
       "source_url": "https://trading.vietcap.com.vn/",
@@ -389,32 +389,32 @@
       "forecast_definition_id": "vnindex_close"
     },
     "change": {
-      "absolute": -11.88,
-      "percent": -0.7105,
-      "direction": "down"
+      "absolute": 1.92,
+      "percent": 0.1157,
+      "direction": "up"
     },
     "forecast_1m": {
-      "value": 1654.0,
-      "low": 1591.0,
-      "high": 1718.0,
-      "as_of": "2027-01-11",
+      "value": 1656.0,
+      "low": 1594.0,
+      "high": 1720.0,
+      "as_of": "2027-01-14",
       "probability_bands": [
         {
-          "low": 1591.0,
-          "high": 1633.0,
-          "probability": 30.3,
+          "low": 1594.0,
+          "high": 1636.0,
+          "probability": 30.6,
           "rank": 2
         },
         {
-          "low": 1633.0,
-          "high": 1676.0,
-          "probability": 39.5,
+          "low": 1636.0,
+          "high": 1678.0,
+          "probability": 38.9,
           "rank": 1
         },
         {
-          "low": 1676.0,
-          "high": 1718.0,
-          "probability": 30.2,
+          "low": 1678.0,
+          "high": 1720.0,
+          "probability": 30.5,
           "rank": 3
         }
       ],
@@ -424,27 +424,27 @@
       "probability_calibrated": false
     },
     "forecast_3m": {
-      "value": 1649.0,
-      "low": 1543.0,
-      "high": 1762.0,
-      "as_of": "2027-03-11",
+      "value": 1651.0,
+      "low": 1546.0,
+      "high": 1763.0,
+      "as_of": "2027-03-14",
       "probability_bands": [
         {
-          "low": 1543.0,
-          "high": 1616.0,
-          "probability": 30.7,
+          "low": 1546.0,
+          "high": 1618.0,
+          "probability": 30.6,
           "rank": 2
         },
         {
-          "low": 1616.0,
-          "high": 1689.0,
-          "probability": 38.9,
+          "low": 1618.0,
+          "high": 1691.0,
+          "probability": 39.2,
           "rank": 1
         },
         {
-          "low": 1689.0,
-          "high": 1762.0,
-          "probability": 30.4,
+          "low": 1691.0,
+          "high": 1763.0,
+          "probability": 30.2,
           "rank": 3
         }
       ],
@@ -459,24 +459,24 @@
         "provider": "Vietcap",
         "source_kind": "observed_history",
         "source_url": "https://trading.vietcap.com.vn/",
-        "as_of": "2026-12-11",
-        "fetched_at": "2026-12-13T13:38:46.015968+00:00",
+        "as_of": "2026-12-14",
+        "fetched_at": "2026-12-14T11:32:26.616585+00:00",
         "cache_status": "live",
         "cache_age_days": 0,
         "forecast_1m": {
-          "value": 1654.0,
-          "low": 1591.0,
-          "high": 1718.0,
-          "as_of": "2027-01-11"
+          "value": 1656.0,
+          "low": 1594.0,
+          "high": 1720.0,
+          "as_of": "2027-01-14"
         },
         "forecast_3m": {
-          "value": 1649.0,
-          "low": 1543.0,
-          "high": 1762.0,
-          "as_of": "2027-03-11"
+          "value": 1651.0,
+          "low": 1546.0,
+          "high": 1763.0,
+          "as_of": "2027-03-14"
         },
         "observations": 180,
-        "span_days": 260,
+        "span_days": 262,
         "method": "Damped robust median-slope projection from dated API history.",
         "official": false
       }
@@ -485,7 +485,7 @@
     "gemini_assisted": false,
     "gemini_input_id": null,
     "gemini_grounding_status": null,
-    "reason_short": "Giá trị giảm 11.88 điểm so với kỳ 2026-12-09. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+    "reason_short": "Giá trị tăng 1.92 điểm so với kỳ 2026-12-11. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
     "ai_context_unverified": null,
     "confidence": "LOW",
     "method": "Ngoại suy giảm chấn từ một nguồn API có lịch sử đủ dài; chưa có nguồn độc lập để xác nhận.",
@@ -619,16 +619,16 @@
     "key": "gold_world",
     "name_vi": "Vàng thế giới",
     "current": {
-      "value": 3743.7,
+      "value": 3705.5,
       "unit": "USD/oz",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF"
     },
     "previous": {
-      "date": "2026-12-10",
-      "bucket": "2026-12-10",
-      "value": 3807.0,
+      "date": "2026-12-11",
+      "bucket": "2026-12-11",
+      "value": 3743.7,
       "unit": "USD/oz",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
@@ -637,32 +637,32 @@
       "forecast_definition_id": "world_gold_usd_oz"
     },
     "change": {
-      "absolute": -63.3,
-      "percent": -1.6627,
+      "absolute": -38.2,
+      "percent": -1.0204,
       "direction": "down"
     },
     "forecast_1m": {
-      "value": 3659.0,
-      "low": 3584.0,
-      "high": 3734.0,
-      "as_of": "2027-01-11",
+      "value": 3470.0,
+      "low": 3396.0,
+      "high": 3544.0,
+      "as_of": "2027-01-14",
       "probability_bands": [
         {
-          "low": 3584.0,
-          "high": 3634.0,
-          "probability": 31.3,
+          "low": 3396.0,
+          "high": 3445.0,
+          "probability": 31.1,
           "rank": 2
         },
         {
-          "low": 3634.0,
-          "high": 3684.0,
-          "probability": 37.4,
+          "low": 3445.0,
+          "high": 3495.0,
+          "probability": 37.8,
           "rank": 1
         },
         {
-          "low": 3684.0,
-          "high": 3734.0,
-          "probability": 31.3,
+          "low": 3495.0,
+          "high": 3544.0,
+          "probability": 31.1,
           "rank": 3
         }
       ],
@@ -672,27 +672,27 @@
       "probability_calibrated": false
     },
     "forecast_3m": {
-      "value": 3565.0,
-      "low": 3446.0,
-      "high": 3685.0,
-      "as_of": "2027-03-11",
+      "value": 3211.0,
+      "low": 3092.0,
+      "high": 3330.0,
+      "as_of": "2027-03-14",
       "probability_bands": [
         {
-          "low": 3446.0,
-          "high": 3526.0,
-          "probability": 31.5,
+          "low": 3092.0,
+          "high": 3171.0,
+          "probability": 31.2,
           "rank": 2
         },
         {
-          "low": 3526.0,
-          "high": 3605.0,
-          "probability": 37.1,
+          "low": 3171.0,
+          "high": 3251.0,
+          "probability": 37.6,
           "rank": 1
         },
         {
-          "low": 3605.0,
-          "high": 3685.0,
-          "probability": 31.4,
+          "low": 3251.0,
+          "high": 3330.0,
+          "probability": 31.2,
           "rank": 3
         }
       ],
@@ -708,18 +708,18 @@
         "input_provider": "Yahoo Finance",
         "source_kind": "local_observed_history",
         "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-14",
         "forecast_1m": {
-          "value": 3659.0,
-          "low": 3584.0,
-          "high": 3734.0,
-          "as_of": "2027-01-11"
+          "value": 3470.0,
+          "low": 3396.0,
+          "high": 3544.0,
+          "as_of": "2027-01-14"
         },
         "forecast_3m": {
-          "value": 3565.0,
-          "low": 3446.0,
-          "high": 3685.0,
-          "as_of": "2027-03-11"
+          "value": 3211.0,
+          "low": 3092.0,
+          "high": 3330.0,
+          "as_of": "2027-03-14"
         },
         "observations": 6,
         "span_days": 7,
@@ -731,7 +731,7 @@
     "gemini_assisted": false,
     "gemini_input_id": null,
     "gemini_grounding_status": null,
-    "reason_short": "Giá trị giảm 63.3 USD/oz so với kỳ 2026-12-10. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+    "reason_short": "Giá trị giảm 38.2 USD/oz so với kỳ 2026-12-11. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
     "ai_context_unverified": null,
     "confidence": "LOW",
     "method": "Kịch bản xu hướng giảm chấn từ 6 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -922,16 +922,16 @@
     "key": "dxy",
     "name_vi": "DXY",
     "current": {
-      "value": 105.51,
+      "value": 105.786,
       "unit": "điểm",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB"
     },
     "previous": {
-      "date": "2026-12-10",
-      "bucket": "2026-12-10",
-      "value": 105.106,
+      "date": "2026-12-11",
+      "bucket": "2026-12-11",
+      "value": 105.51,
       "unit": "điểm",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
@@ -940,31 +940,31 @@
       "forecast_definition_id": "dxy_index"
     },
     "change": {
-      "absolute": 0.404,
-      "percent": 0.3844,
+      "absolute": 0.276,
+      "percent": 0.2616,
       "direction": "up"
     },
     "forecast_1m": {
-      "value": 106.8,
-      "low": 104.7,
-      "high": 108.9,
-      "as_of": "2027-01-11",
+      "value": 108.0,
+      "low": 105.9,
+      "high": 110.1,
+      "as_of": "2027-01-14",
       "probability_bands": [
         {
-          "low": 104.7,
-          "high": 106.1,
+          "low": 105.9,
+          "high": 107.3,
           "probability": 31.3,
           "rank": 2
         },
         {
-          "low": 106.1,
-          "high": 107.5,
+          "low": 107.3,
+          "high": 108.7,
           "probability": 37.4,
           "rank": 1
         },
         {
-          "low": 107.5,
-          "high": 108.9,
+          "low": 108.7,
+          "high": 110.1,
           "probability": 31.3,
           "rank": 3
         }
@@ -975,28 +975,28 @@
       "probability_calibrated": false
     },
     "forecast_3m": {
-      "value": 108.3,
-      "low": 104.9,
-      "high": 111.6,
-      "as_of": "2027-03-11",
+      "value": 110.4,
+      "low": 107.0,
+      "high": 113.8,
+      "as_of": "2027-03-14",
       "probability_bands": [
         {
-          "low": 104.9,
-          "high": 107.1,
-          "probability": 30.7,
-          "rank": 3
+          "low": 107.0,
+          "high": 109.3,
+          "probability": 31.8,
+          "rank": 2
         },
         {
-          "low": 107.1,
-          "high": 109.4,
-          "probability": 38.5,
+          "low": 109.3,
+          "high": 111.5,
+          "probability": 36.4,
           "rank": 1
         },
         {
-          "low": 109.4,
-          "high": 111.6,
-          "probability": 30.8,
-          "rank": 2
+          "low": 111.5,
+          "high": 113.8,
+          "probability": 31.8,
+          "rank": 3
         }
       ],
       "probability_kind": "heuristic_scenario_weight",
@@ -1011,18 +1011,18 @@
         "input_provider": "Yahoo Finance",
         "source_kind": "local_observed_history",
         "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-14",
         "forecast_1m": {
-          "value": 106.8,
-          "low": 104.7,
-          "high": 108.9,
-          "as_of": "2027-01-11"
+          "value": 108.0,
+          "low": 105.9,
+          "high": 110.1,
+          "as_of": "2027-01-14"
         },
         "forecast_3m": {
-          "value": 108.3,
-          "low": 104.9,
-          "high": 111.6,
-          "as_of": "2027-03-11"
+          "value": 110.4,
+          "low": 107.0,
+          "high": 113.8,
+          "as_of": "2027-03-14"
         },
         "observations": 6,
         "span_days": 7,
@@ -1034,7 +1034,7 @@
     "gemini_assisted": false,
     "gemini_input_id": null,
     "gemini_grounding_status": null,
-    "reason_short": "Giá trị tăng 0.404 điểm so với kỳ 2026-12-10. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+    "reason_short": "Giá trị tăng 0.276 điểm so với kỳ 2026-12-11. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
     "ai_context_unverified": null,
     "confidence": "LOW",
     "method": "Kịch bản xu hướng giảm chấn từ 6 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -1190,16 +1190,16 @@
     "key": "oil_prices",
     "name_vi": "Giá dầu WTI",
     "current": {
-      "value": 77.2,
+      "value": 78.27,
       "unit": "USD/thùng",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF"
     },
     "previous": {
-      "date": "2026-12-10",
-      "bucket": "2026-12-10",
-      "value": 82.79,
+      "date": "2026-12-11",
+      "bucket": "2026-12-11",
+      "value": 77.2,
       "unit": "USD/thùng",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
@@ -1208,9 +1208,9 @@
       "forecast_definition_id": "wti_usd_barrel"
     },
     "change": {
-      "absolute": -5.59,
-      "percent": -6.752,
-      "direction": "down"
+      "absolute": 1.07,
+      "percent": 1.386,
+      "direction": "up"
     },
     "forecast_1m": {
       "value": 85.0,
@@ -1282,8 +1282,8 @@
         "provider": "EIA STEO",
         "source_kind": "official_forecast",
         "source_url": "https://www.eia.gov/outlooks/steo/",
-        "as_of": "2026-12-13",
-        "fetched_at": "2026-12-13T13:38:46.015968+00:00",
+        "as_of": "2026-12-14",
+        "fetched_at": "2026-12-14T11:32:26.616585+00:00",
         "cache_status": "live",
         "forecast_1m": {
           "value": 85.0,
@@ -1308,7 +1308,7 @@
     "gemini_assisted": false,
     "gemini_input_id": null,
     "gemini_grounding_status": null,
-    "reason_short": "Giá trị giảm 5.59 USD/thùng so với kỳ 2026-12-10. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+    "reason_short": "Giá trị tăng 1.07 USD/thùng so với kỳ 2026-12-11. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
     "ai_context_unverified": null,
     "confidence": "LOW",
     "method": "Ngoại suy giảm chấn từ một nguồn API có lịch sử đủ dài; chưa có nguồn độc lập để xác nhận.",
