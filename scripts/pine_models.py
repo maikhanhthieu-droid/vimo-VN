@@ -1741,3 +1741,24 @@ def evaluate_pine_suite(
         },
         "equity_screener": screener,
     }
+
+
+def format_pine_telegram_summary(pine_signals: dict[str, Any]) -> str:
+    """Build a form-safe Telegram summary line (avoid &, +, bare % for curl -d)."""
+    models = pine_signals.get("models") or {}
+    v7 = models.get("macro_academic_v7") or {}
+    mavn = models.get("mavn_v321") or {}
+    yc = models.get("yield_curve_lab_v230") or {}
+    tp = models.get("macro_tp_v822") or {}
+    stocks = (pine_signals.get("equity_screener") or {}).get("stocks") or []
+    top_stocks = [s["ticker"] for s in stocks if "ƯU TIÊN CAO" in str(s.get("filter_tag") or "")][:6]
+    top_str = ", ".join(top_stocks) if top_stocks else "chua co"
+    risk_txt = f"{v7.get('risk_pct')} pct" if _is_num(v7.get("risk_pct")) else "NA"
+    line = (
+        f"Pine TV: {v7.get('bucket_label', 'NA')} ({risk_txt}), "
+        f"MAVN {mavn.get('regime_text', 'NA')}, "
+        f"YieldCurve {yc.get('yc_code', 'NA')}, "
+        f"TPCP {tp.get('system_state', 'NA')} ({tp.get('system_observed', 'NA')}), "
+        f"Loc uu tien cao ({len([s for s in stocks if 'ƯU TIÊN CAO' in str(s.get('filter_tag') or '')])} ma): {top_str}"
+    )
+    return line.replace("&", "va").replace("+", " ").replace("%", " pct")

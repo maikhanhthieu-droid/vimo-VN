@@ -32,14 +32,14 @@ try:
         build_forecast_consensus,
         collect_external_forecast_data,
     )
-    from pine_models import evaluate_pine_suite
+    from pine_models import evaluate_pine_suite, format_pine_telegram_summary
     from pine_render import PINE_CSS, render_pine_tab_html
 except ModuleNotFoundError:
     from scripts.forecast_consensus import (
         build_forecast_consensus,
         collect_external_forecast_data,
     )
-    from scripts.pine_models import evaluate_pine_suite
+    from scripts.pine_models import evaluate_pine_suite, format_pine_telegram_summary
     from scripts.pine_render import PINE_CSS, render_pine_tab_html
 
 
@@ -3990,10 +3990,11 @@ def main() -> None:
 
     vip_available = payload["coverage"]["vip_available"]
     vip_cards = payload["coverage"]["vip_cards"]
+    pine_line = format_pine_telegram_summary(pine_signals)
     summary = (
         f"vimo-VN updated: {available}/{len(cards)} cards have observed values; "
         f"VIP {vip_available}/{vip_cards}; Gemini {gemini_analysis['status']}; "
-        f"pending changes {memory_summary['pending_ai_events']}."
+        f"pending changes {memory_summary['pending_ai_events']}.%0A{pine_line}"
     )
     (OUTPUT_DIR / "telegram_summary.txt").write_text(summary + "\n", encoding="utf-8")
     print(summary)

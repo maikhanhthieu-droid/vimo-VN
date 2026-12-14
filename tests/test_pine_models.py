@@ -195,6 +195,12 @@ class PineModelsTests(unittest.TestCase):
         self.assertEqual(vcb["hose_sector"], "VNFIN")
         self.assertIn(vcb["band_pos"], {"DUOI P25", "P25-P50", "P50-P75", "TREN P75"})
 
+        tg_line = pine_models.format_pine_telegram_summary(res)
+        self.assertIn("Pine TV:", tg_line)
+        self.assertNotIn("&", tg_line)
+        self.assertNotIn("+", tg_line)
+        self.assertNotIn("%", tg_line)
+
     def test_render_html_with_pine_tab_preserves_legacy_card_classes(self) -> None:
         inputs = _build_synthetic_inputs(180)
         now = datetime(2026, 12, 14, 10, 0, tzinfo=timezone.utc)
