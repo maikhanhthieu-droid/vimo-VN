@@ -7,10 +7,6 @@
         "source_url": "https://trading.vietcap.com.vn/",
         "points": [
           {
-            "date": "2026-04-01",
-            "value": 1702.93
-          },
-          {
             "date": "2026-04-02",
             "value": 1694.82
           },
@@ -724,10 +720,14 @@
           },
           {
             "date": "2026-12-17",
-            "value": 1649.53
+            "value": 1648.63
+          },
+          {
+            "date": "2026-12-18",
+            "value": 1655.51
           }
         ],
-        "fetched_at": "2026-12-17T06:13:53.867873+00:00",
+        "fetched_at": "2026-12-18T05:40:05.123962+00:00",
         "cache_status": "live"
       }
     ],
@@ -740,8 +740,8 @@
         "provider": "EIA STEO",
         "source_kind": "official_forecast",
         "source_url": "https://www.eia.gov/outlooks/steo/",
-        "as_of": "2026-12-17",
-        "fetched_at": "2026-12-17T06:13:53.867873+00:00",
+        "as_of": "2026-12-18",
+        "fetched_at": "2026-12-18T05:40:05.123962+00:00",
         "cache_status": "live",
         "forecast_1m": {
           "value": 85.0,
@@ -804,5 +804,5 @@
       "credential_mode": "shared_demo"
     }
   ],
-  "generated_at": "2026-12-17T06:13:53.867873+00:00"
+  "generated_at": "2026-12-18T05:40:05.123962+00:00"
 }
