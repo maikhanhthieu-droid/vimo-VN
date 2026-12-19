@@ -724,10 +724,10 @@
           },
           {
             "date": "2026-12-18",
-            "value": 1655.51
+            "value": 1643.33
           }
         ],
-        "fetched_at": "2026-12-18T05:40:05.123962+00:00",
+        "fetched_at": "2026-12-19T05:29:54.796987+00:00",
         "cache_status": "live"
       }
     ],
@@ -742,7 +742,7 @@
         "source_url": "https://www.eia.gov/outlooks/steo/",
         "as_of": "2026-12-18",
         "fetched_at": "2026-12-18T05:40:05.123962+00:00",
-        "cache_status": "live",
+        "cache_status": "stale",
         "forecast_1m": {
           "value": 85.0,
           "low": 85.0,
@@ -759,7 +759,8 @@
         "span_days": 0,
         "method": "EIA Short-Term Energy Outlook monthly projection.",
         "official": true,
-        "credential_mode": "shared_demo"
+        "credential_mode": "shared_demo",
+        "cache_age_days": 0
       }
     ]
   },
@@ -795,14 +796,16 @@
     },
     {
       "provider": "EIA STEO",
-      "status": "demo",
+      "status": "stale_cache",
       "series": [
         "oil_prices"
       ],
-      "errors": {},
+      "errors": {
+        "oil_prices": "HTTP_403"
+      },
       "key_required": true,
       "credential_mode": "shared_demo"
     }
   ],
-  "generated_at": "2026-12-18T05:40:05.123962+00:00"
+  "generated_at": "2026-12-19T05:29:54.796987+00:00"
 }
