@@ -1,8 +1,8 @@
 {
   "schema_version": "vimo.forecasts.v1",
   "producer": "maikhanhthieu-droid/vimo-VN",
-  "generated_at": "2026-12-19T05:29:54.796987+00:00",
-  "as_of": "2026-12-19",
+  "generated_at": "2026-12-20T05:23:38.279596+00:00",
+  "as_of": "2026-12-20",
   "status": "ok",
   "horizons": [
     "1_month",
@@ -220,33 +220,33 @@
     {
       "id": "fx_market_usd_vnd",
       "current": {
-        "value": 26026.4,
+        "value": 26020.27,
         "unit": "VND/USD",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/"
       },
       "forecast_1m": {
-        "value": 25879.0,
-        "low": 25358.0,
-        "high": 26399.0,
-        "as_of": "2027-01-19",
+        "value": 26066.0,
+        "low": 25545.0,
+        "high": 26586.0,
+        "as_of": "2027-01-20",
         "probability_bands": [
           {
-            "low": 25358.0,
-            "high": 25705.0,
+            "low": 25545.0,
+            "high": 25892.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 25705.0,
-            "high": 26052.0,
+            "low": 25892.0,
+            "high": 26239.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 26052.0,
-            "high": 26399.0,
+            "low": 26239.0,
+            "high": 26586.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -257,26 +257,26 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 25716.0,
-        "low": 24883.0,
-        "high": 26549.0,
-        "as_of": "2027-03-19",
+        "value": 26115.0,
+        "low": 25283.0,
+        "high": 26948.0,
+        "as_of": "2027-03-20",
         "probability_bands": [
           {
-            "low": 24883.0,
-            "high": 25438.0,
+            "low": 25283.0,
+            "high": 25838.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 25438.0,
-            "high": 25994.0,
+            "low": 25838.0,
+            "high": 26393.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 25994.0,
-            "high": 26549.0,
+            "low": 26393.0,
+            "high": 26948.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -296,18 +296,18 @@
           "input_provider": "Open ER API",
           "source_kind": "local_observed_history",
           "source_url": "https://open.er-api.com/",
-          "as_of": "2026-12-19",
+          "as_of": "2026-12-20",
           "forecast_1m": {
-            "value": 25879.0,
-            "low": 25358.0,
-            "high": 26399.0,
-            "as_of": "2027-01-19"
+            "value": 26066.0,
+            "low": 25545.0,
+            "high": 26586.0,
+            "as_of": "2027-01-20"
           },
           "forecast_3m": {
-            "value": 25716.0,
-            "low": 24883.0,
-            "high": 26549.0,
-            "as_of": "2027-03-19"
+            "value": 26115.0,
+            "low": 25283.0,
+            "high": 26948.0,
+            "as_of": "2027-03-20"
           },
           "observations": 6,
           "span_days": 5,
@@ -324,103 +324,19 @@
     {
       "id": "stock_market",
       "current": {
-        "value": 1643.33,
+        "value": null,
         "unit": "điểm",
-        "date": "2026-12-18",
-        "source": "Vietcap",
-        "source_url": "https://trading.vietcap.com.vn/"
+        "date": "2026-12-20",
+        "source": "Stooq/Yahoo",
+        "source_url": "https://stooq.com/"
       },
-      "forecast_1m": {
-        "value": 1636.0,
-        "low": 1578.0,
-        "high": 1696.0,
-        "as_of": "2027-01-18",
-        "probability_bands": [
-          {
-            "low": 1578.0,
-            "high": 1617.0,
-            "probability": 30.3,
-            "rank": 2
-          },
-          {
-            "low": 1617.0,
-            "high": 1657.0,
-            "probability": 39.5,
-            "rank": 1
-          },
-          {
-            "low": 1657.0,
-            "high": 1696.0,
-            "probability": 30.2,
-            "rank": 3
-          }
-        ],
-        "probability_kind": "heuristic_scenario_weight",
-        "probability_method": "confidence_weighted_triangular_scenario_v1",
-        "probability_total": 100.0,
-        "probability_calibrated": false
-      },
-      "forecast_3m": {
-        "value": 1630.0,
-        "low": 1531.0,
-        "high": 1736.0,
-        "as_of": "2027-03-18",
-        "probability_bands": [
-          {
-            "low": 1531.0,
-            "high": 1599.0,
-            "probability": 30.6,
-            "rank": 2
-          },
-          {
-            "low": 1599.0,
-            "high": 1668.0,
-            "probability": 39.2,
-            "rank": 1
-          },
-          {
-            "low": 1668.0,
-            "high": 1736.0,
-            "probability": 30.2,
-            "rank": 3
-          }
-        ],
-        "probability_kind": "heuristic_scenario_weight",
-        "probability_method": "confidence_weighted_triangular_scenario_v1",
-        "probability_total": 100.0,
-        "probability_calibrated": false
-      },
-      "forecast_status": "SINGLE_SOURCE",
-      "confidence": "LOW",
-      "method": "Ngoại suy giảm chấn từ một nguồn API có lịch sử đủ dài; chưa có nguồn độc lập để xác nhận.",
-      "warning": "NGHI NGỜ: chỉ có một nguồn API; không phải dự báo đồng thuận.",
-      "sources": [
-        {
-          "provider": "Vietcap",
-          "source_kind": "observed_history",
-          "source_url": "https://trading.vietcap.com.vn/",
-          "as_of": "2026-12-18",
-          "fetched_at": "2026-12-19T05:29:54.796987+00:00",
-          "cache_status": "live",
-          "cache_age_days": 0,
-          "forecast_1m": {
-            "value": 1636.0,
-            "low": 1578.0,
-            "high": 1696.0,
-            "as_of": "2027-01-18"
-          },
-          "forecast_3m": {
-            "value": 1630.0,
-            "low": 1531.0,
-            "high": 1736.0,
-            "as_of": "2027-03-18"
-          },
-          "observations": 180,
-          "span_days": 260,
-          "method": "Damped robust median-slope projection from dated API history.",
-          "official": false
-        }
-      ],
+      "forecast_1m": null,
+      "forecast_3m": null,
+      "forecast_status": "INSUFFICIENT_SOURCES",
+      "confidence": "WAITING_FOR_DATA",
+      "method": "Không ngoại suy: chuỗi chưa đủ kỳ cùng định nghĩa hoặc không phải chỉ tiêu thời điểm.",
+      "warning": null,
+      "sources": [],
       "gemini_assisted": false,
       "gemini_context": null,
       "gemini_sources": [],
@@ -849,7 +765,7 @@
     {
       "id": "oil_prices",
       "current": {
-        "value": 81.25,
+        "value": 80.69,
         "unit": "USD/thùng",
         "date": "2026-12-18",
         "source": "Yahoo Finance",
@@ -948,7 +864,7 @@
           "method": "EIA Short-Term Energy Outlook monthly projection.",
           "official": true,
           "credential_mode": "shared_demo",
-          "cache_age_days": 0
+          "cache_age_days": 1
         }
       ],
       "gemini_assisted": false,
@@ -2627,11 +2543,13 @@
     },
     {
       "provider": "Vietcap",
-      "status": "ok",
+      "status": "stale_cache",
       "series": [
         "stock_market"
       ],
-      "errors": {},
+      "errors": {
+        "stock_market": "HTTP_400"
+      },
       "key_required": false
     },
     {

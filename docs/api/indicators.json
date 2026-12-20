@@ -37,7 +37,7 @@
     "id": "fx_market_usd_vnd",
     "group": "financial",
     "name": "USD/VND thị trường",
-    "value": 26026.4,
+    "value": 26020.27,
     "unit": "VND/USD",
     "change_label": "daily · AUTO · OK",
     "direction": "flat",
@@ -48,24 +48,7 @@
     "schedule": "daily",
     "health": "OK",
     "vip": false,
-    "updated_at": "Sat, 19 Dec 2026 00:02:31 +0000"
-  },
-  {
-    "id": "stock_market",
-    "group": "financial",
-    "name": "VN-Index",
-    "value": 1643.33,
-    "unit": "điểm",
-    "change_label": "daily · AUTO · OK",
-    "direction": "flat",
-    "source": "Vietcap",
-    "source_url": "https://trading.vietcap.com.vn/",
-    "source_quality": "AUTO",
-    "source_note": null,
-    "schedule": "daily",
-    "health": "OK",
-    "vip": false,
-    "updated_at": "2026-12-18"
+    "updated_at": "Sun, 20 Dec 2026 00:02:31 +0000"
   },
   {
     "id": "govt_bond_yield",
@@ -241,7 +224,7 @@
     "id": "oil_prices",
     "group": "global",
     "name": "Giá dầu WTI",
-    "value": 81.25,
+    "value": 80.69,
     "unit": "USD/thùng",
     "change_label": "daily · AUTO · OK",
     "direction": "up",
