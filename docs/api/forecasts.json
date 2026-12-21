@@ -1,8 +1,8 @@
 {
   "schema_version": "vimo.forecasts.v1",
   "producer": "maikhanhthieu-droid/vimo-VN",
-  "generated_at": "2026-12-20T05:23:38.279596+00:00",
-  "as_of": "2026-12-20",
+  "generated_at": "2026-12-21T05:57:03.205929+00:00",
+  "as_of": "2026-12-21",
   "status": "ok",
   "horizons": [
     "1_month",
@@ -220,33 +220,33 @@
     {
       "id": "fx_market_usd_vnd",
       "current": {
-        "value": 26020.27,
+        "value": 26056.81,
         "unit": "VND/USD",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/"
       },
       "forecast_1m": {
-        "value": 26066.0,
-        "low": 25545.0,
-        "high": 26586.0,
-        "as_of": "2027-01-20",
+        "value": 26118.0,
+        "low": 25596.0,
+        "high": 26639.0,
+        "as_of": "2027-01-21",
         "probability_bands": [
           {
-            "low": 25545.0,
-            "high": 25892.0,
+            "low": 25596.0,
+            "high": 25944.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 25892.0,
-            "high": 26239.0,
+            "low": 25944.0,
+            "high": 26291.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 26239.0,
-            "high": 26586.0,
+            "low": 26291.0,
+            "high": 26639.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -257,26 +257,26 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 26115.0,
-        "low": 25283.0,
-        "high": 26948.0,
-        "as_of": "2027-03-20",
+        "value": 26184.0,
+        "low": 25351.0,
+        "high": 27018.0,
+        "as_of": "2027-03-21",
         "probability_bands": [
           {
-            "low": 25283.0,
-            "high": 25838.0,
+            "low": 25351.0,
+            "high": 25907.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 25838.0,
-            "high": 26393.0,
+            "low": 25907.0,
+            "high": 26462.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 26393.0,
-            "high": 26948.0,
+            "low": 26462.0,
+            "high": 27018.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -296,18 +296,18 @@
           "input_provider": "Open ER API",
           "source_kind": "local_observed_history",
           "source_url": "https://open.er-api.com/",
-          "as_of": "2026-12-20",
+          "as_of": "2026-12-21",
           "forecast_1m": {
-            "value": 26066.0,
-            "low": 25545.0,
-            "high": 26586.0,
-            "as_of": "2027-01-20"
+            "value": 26118.0,
+            "low": 25596.0,
+            "high": 26639.0,
+            "as_of": "2027-01-21"
           },
           "forecast_3m": {
-            "value": 26115.0,
-            "low": 25283.0,
-            "high": 26948.0,
-            "as_of": "2027-03-20"
+            "value": 26184.0,
+            "low": 25351.0,
+            "high": 27018.0,
+            "as_of": "2027-03-21"
           },
           "observations": 6,
           "span_days": 5,
@@ -324,19 +324,103 @@
     {
       "id": "stock_market",
       "current": {
-        "value": null,
+        "value": 1629.92,
         "unit": "điểm",
-        "date": "2026-12-20",
-        "source": "Stooq/Yahoo",
-        "source_url": "https://stooq.com/"
+        "date": "2026-12-21",
+        "source": "Vietcap",
+        "source_url": "https://trading.vietcap.com.vn/"
       },
-      "forecast_1m": null,
-      "forecast_3m": null,
-      "forecast_status": "INSUFFICIENT_SOURCES",
-      "confidence": "WAITING_FOR_DATA",
-      "method": "Không ngoại suy: chuỗi chưa đủ kỳ cùng định nghĩa hoặc không phải chỉ tiêu thời điểm.",
-      "warning": null,
-      "sources": [],
+      "forecast_1m": {
+        "value": 1622.0,
+        "low": 1565.0,
+        "high": 1682.0,
+        "as_of": "2027-01-21",
+        "probability_bands": [
+          {
+            "low": 1565.0,
+            "high": 1604.0,
+            "probability": 30.7,
+            "rank": 2
+          },
+          {
+            "low": 1604.0,
+            "high": 1643.0,
+            "probability": 38.9,
+            "rank": 1
+          },
+          {
+            "low": 1643.0,
+            "high": 1682.0,
+            "probability": 30.4,
+            "rank": 3
+          }
+        ],
+        "probability_kind": "heuristic_scenario_weight",
+        "probability_method": "confidence_weighted_triangular_scenario_v1",
+        "probability_total": 100.0,
+        "probability_calibrated": false
+      },
+      "forecast_3m": {
+        "value": 1617.0,
+        "low": 1519.0,
+        "high": 1722.0,
+        "as_of": "2027-03-21",
+        "probability_bands": [
+          {
+            "low": 1519.0,
+            "high": 1587.0,
+            "probability": 30.9,
+            "rank": 2
+          },
+          {
+            "low": 1587.0,
+            "high": 1654.0,
+            "probability": 38.6,
+            "rank": 1
+          },
+          {
+            "low": 1654.0,
+            "high": 1722.0,
+            "probability": 30.5,
+            "rank": 3
+          }
+        ],
+        "probability_kind": "heuristic_scenario_weight",
+        "probability_method": "confidence_weighted_triangular_scenario_v1",
+        "probability_total": 100.0,
+        "probability_calibrated": false
+      },
+      "forecast_status": "SINGLE_SOURCE",
+      "confidence": "LOW",
+      "method": "Ngoại suy giảm chấn từ một nguồn API có lịch sử đủ dài; chưa có nguồn độc lập để xác nhận.",
+      "warning": "NGHI NGỜ: chỉ có một nguồn API; không phải dự báo đồng thuận.",
+      "sources": [
+        {
+          "provider": "Vietcap",
+          "source_kind": "observed_history",
+          "source_url": "https://trading.vietcap.com.vn/",
+          "as_of": "2026-12-21",
+          "fetched_at": "2026-12-21T05:57:03.205929+00:00",
+          "cache_status": "live",
+          "cache_age_days": 0,
+          "forecast_1m": {
+            "value": 1622.0,
+            "low": 1565.0,
+            "high": 1682.0,
+            "as_of": "2027-01-21"
+          },
+          "forecast_3m": {
+            "value": 1617.0,
+            "low": 1519.0,
+            "high": 1722.0,
+            "as_of": "2027-03-21"
+          },
+          "observations": 180,
+          "span_days": 262,
+          "method": "Damped robust median-slope projection from dated API history.",
+          "official": false
+        }
+      ],
       "gemini_assisted": false,
       "gemini_context": null,
       "gemini_sources": [],
@@ -450,33 +534,33 @@
     {
       "id": "gold_world",
       "current": {
-        "value": 3677.8999,
+        "value": 3674.3,
         "unit": "USD/oz",
-        "date": "2026-12-18",
+        "date": "2026-12-21",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/GC%3DF"
       },
       "forecast_1m": {
-        "value": 3537.0,
-        "low": 3463.0,
-        "high": 3610.0,
-        "as_of": "2027-01-18",
+        "value": 3576.0,
+        "low": 3502.0,
+        "high": 3649.0,
+        "as_of": "2027-01-21",
         "probability_bands": [
           {
-            "low": 3463.0,
-            "high": 3512.0,
+            "low": 3502.0,
+            "high": 3551.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 3512.0,
-            "high": 3561.0,
+            "low": 3551.0,
+            "high": 3600.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 3561.0,
-            "high": 3610.0,
+            "low": 3600.0,
+            "high": 3649.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -487,26 +571,26 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 3382.0,
-        "low": 3264.0,
-        "high": 3499.0,
-        "as_of": "2027-03-18",
+        "value": 3467.0,
+        "low": 3349.0,
+        "high": 3584.0,
+        "as_of": "2027-03-21",
         "probability_bands": [
           {
-            "low": 3264.0,
-            "high": 3342.0,
+            "low": 3349.0,
+            "high": 3427.0,
             "probability": 31.1,
             "rank": 3
           },
           {
-            "low": 3342.0,
-            "high": 3421.0,
+            "low": 3427.0,
+            "high": 3506.0,
             "probability": 37.7,
             "rank": 1
           },
           {
-            "low": 3421.0,
-            "high": 3499.0,
+            "low": 3506.0,
+            "high": 3584.0,
             "probability": 31.2,
             "rank": 2
           }
@@ -526,18 +610,18 @@
           "input_provider": "Yahoo Finance",
           "source_kind": "local_observed_history",
           "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-          "as_of": "2026-12-18",
+          "as_of": "2026-12-21",
           "forecast_1m": {
-            "value": 3537.0,
-            "low": 3463.0,
-            "high": 3610.0,
-            "as_of": "2027-01-18"
+            "value": 3576.0,
+            "low": 3502.0,
+            "high": 3649.0,
+            "as_of": "2027-01-21"
           },
           "forecast_3m": {
-            "value": 3382.0,
-            "low": 3264.0,
-            "high": 3499.0,
-            "as_of": "2027-03-18"
+            "value": 3467.0,
+            "low": 3349.0,
+            "high": 3584.0,
+            "as_of": "2027-03-21"
           },
           "observations": 6,
           "span_days": 7,
@@ -661,35 +745,35 @@
     {
       "id": "dxy",
       "current": {
-        "value": 106.29,
+        "value": 106.305,
         "unit": "điểm",
-        "date": "2026-12-18",
+        "date": "2026-12-21",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB"
       },
       "forecast_1m": {
-        "value": 108.0,
-        "low": 105.8,
-        "high": 110.1,
-        "as_of": "2027-01-18",
+        "value": 107.5,
+        "low": 105.4,
+        "high": 109.6,
+        "as_of": "2027-01-21",
         "probability_bands": [
           {
-            "low": 105.8,
-            "high": 107.2,
-            "probability": 30.4,
-            "rank": 3
+            "low": 105.4,
+            "high": 106.8,
+            "probability": 31.3,
+            "rank": 2
           },
           {
-            "low": 107.2,
-            "high": 108.7,
-            "probability": 39.0,
+            "low": 106.8,
+            "high": 108.2,
+            "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 108.7,
-            "high": 110.1,
-            "probability": 30.6,
-            "rank": 2
+            "low": 108.2,
+            "high": 109.6,
+            "probability": 31.3,
+            "rank": 3
           }
         ],
         "probability_kind": "heuristic_scenario_weight",
@@ -698,26 +782,26 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 109.8,
-        "low": 106.4,
-        "high": 113.2,
-        "as_of": "2027-03-18",
+        "value": 108.8,
+        "low": 105.4,
+        "high": 112.2,
+        "as_of": "2027-03-21",
         "probability_bands": [
           {
-            "low": 106.4,
-            "high": 108.7,
+            "low": 105.4,
+            "high": 107.7,
             "probability": 31.8,
             "rank": 2
           },
           {
-            "low": 108.7,
-            "high": 110.9,
+            "low": 107.7,
+            "high": 109.9,
             "probability": 36.4,
             "rank": 1
           },
           {
-            "low": 110.9,
-            "high": 113.2,
+            "low": 109.9,
+            "high": 112.2,
             "probability": 31.8,
             "rank": 3
           }
@@ -737,18 +821,18 @@
           "input_provider": "Yahoo Finance",
           "source_kind": "local_observed_history",
           "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-          "as_of": "2026-12-18",
+          "as_of": "2026-12-21",
           "forecast_1m": {
-            "value": 108.0,
-            "low": 105.8,
-            "high": 110.1,
-            "as_of": "2027-01-18"
+            "value": 107.5,
+            "low": 105.4,
+            "high": 109.6,
+            "as_of": "2027-01-21"
           },
           "forecast_3m": {
-            "value": 109.8,
-            "low": 106.4,
-            "high": 113.2,
-            "as_of": "2027-03-18"
+            "value": 108.8,
+            "low": 105.4,
+            "high": 112.2,
+            "as_of": "2027-03-21"
           },
           "observations": 6,
           "span_days": 7,
@@ -765,9 +849,9 @@
     {
       "id": "oil_prices",
       "current": {
-        "value": 80.69,
+        "value": 80.9,
         "unit": "USD/thùng",
-        "date": "2026-12-18",
+        "date": "2026-12-21",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/CL%3DF"
       },
@@ -864,7 +948,7 @@
           "method": "EIA Short-Term Energy Outlook monthly projection.",
           "official": true,
           "credential_mode": "shared_demo",
-          "cache_age_days": 1
+          "cache_age_days": 3
         }
       ],
       "gemini_assisted": false,
@@ -2543,13 +2627,11 @@
     },
     {
       "provider": "Vietcap",
-      "status": "stale_cache",
+      "status": "ok",
       "series": [
         "stock_market"
       ],
-      "errors": {
-        "stock_market": "HTTP_400"
-      },
+      "errors": {},
       "key_required": false
     },
     {

@@ -7,10 +7,6 @@
         "source_url": "https://trading.vietcap.com.vn/",
         "points": [
           {
-            "date": "2026-04-02",
-            "value": 1694.82
-          },
-          {
             "date": "2026-04-03",
             "value": 1684.04
           },
@@ -725,11 +721,14 @@
           {
             "date": "2026-12-18",
             "value": 1643.33
+          },
+          {
+            "date": "2026-12-21",
+            "value": 1629.92
           }
         ],
-        "fetched_at": "2026-12-19T05:29:54.796987+00:00",
-        "cache_status": "stale",
-        "cache_age_days": 0
+        "fetched_at": "2026-12-21T05:57:03.205929+00:00",
+        "cache_status": "live"
       }
     ],
     "gold_world": [],
@@ -761,7 +760,7 @@
         "method": "EIA Short-Term Energy Outlook monthly projection.",
         "official": true,
         "credential_mode": "shared_demo",
-        "cache_age_days": 1
+        "cache_age_days": 3
       }
     ]
   },
@@ -781,13 +780,11 @@
     },
     {
       "provider": "Vietcap",
-      "status": "stale_cache",
+      "status": "ok",
       "series": [
         "stock_market"
       ],
-      "errors": {
-        "stock_market": "HTTP_400"
-      },
+      "errors": {},
       "key_required": false
     },
     {
@@ -810,5 +807,5 @@
       "credential_mode": "shared_demo"
     }
   ],
-  "generated_at": "2026-12-20T05:23:38.279596+00:00"
+  "generated_at": "2026-12-21T05:57:03.205929+00:00"
 }
