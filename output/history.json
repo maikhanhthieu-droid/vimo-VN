@@ -250,6 +250,17 @@
         "source_quality": "AUTO_VBMA_PDF",
         "source_note": null,
         "forecast_definition_id": "interbank_overnight_rate"
+      },
+      {
+        "date": "2026-12-18",
+        "bucket": "2026-W51",
+        "value": 1.64,
+        "unit": "%",
+        "source": "VBMA",
+        "source_url": "https://vbma.org.vn/storage/reports/December2026/14122026%20-%2018122026%20BAO%20CAO%20TUAN%20TTTP.pdf",
+        "source_quality": "AUTO_VBMA_PDF",
+        "source_note": null,
+        "forecast_definition_id": "interbank_overnight_rate"
       }
     ],
     "fx_central_rate": [
@@ -276,17 +287,6 @@
       }
     ],
     "fx_market_usd_vnd": [
-      {
-        "date": "2026-09-13",
-        "bucket": "2026-09-13",
-        "value": 25876.38,
-        "unit": "VND/USD",
-        "source": "Open ER API",
-        "source_url": "https://open.er-api.com/",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "market_vnd_usd"
-      },
       {
         "date": "2026-09-14",
         "bucket": "2026-09-14",
@@ -1375,19 +1375,20 @@
         "source_quality": "AUTO",
         "source_note": null,
         "forecast_definition_id": "market_vnd_usd"
+      },
+      {
+        "date": "2026-12-23",
+        "bucket": "2026-12-23",
+        "value": 26071.88,
+        "unit": "VND/USD",
+        "source": "Open ER API",
+        "source_url": "https://open.er-api.com/",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "market_vnd_usd"
       }
     ],
     "stock_market": [
-      {
-        "date": "2026-07-28",
-        "bucket": "2026-07-28",
-        "value": 1664.07,
-        "unit": "điểm",
-        "source": "Vietcap",
-        "source_url": "https://trading.vietcap.com.vn/",
-        "source_quality": "AUTO",
-        "source_note": null
-      },
       {
         "date": "2026-07-29",
         "bucket": "2026-07-29",
@@ -2474,6 +2475,17 @@
         "source_quality": "AUTO",
         "source_note": null,
         "forecast_definition_id": "vnindex_close"
+      },
+      {
+        "date": "2026-12-23",
+        "bucket": "2026-12-23",
+        "value": 1606.18,
+        "unit": "điểm",
+        "source": "Vietcap",
+        "source_url": "https://trading.vietcap.com.vn/",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "vnindex_close"
       }
     ],
     "govt_bond_yield": [
@@ -2716,20 +2728,20 @@
         "source_quality": "AUTO_VBMA_PDF",
         "source_note": null,
         "forecast_definition_id": "vn_government_bond_10y_yield"
+      },
+      {
+        "date": "2026-12-18",
+        "bucket": "2026-W51",
+        "value": 4.38,
+        "unit": "%",
+        "source": "VBMA",
+        "source_url": "https://vbma.org.vn/storage/reports/December2026/14122026%20-%2018122026%20BAO%20CAO%20TUAN%20TTTP.pdf",
+        "source_quality": "AUTO_VBMA_PDF",
+        "source_note": null,
+        "forecast_definition_id": "vn_government_bond_10y_yield"
       }
     ],
     "gold_world": [
-      {
-        "date": "2026-08-04",
-        "bucket": "2026-08-04",
-        "value": 4112.1001,
-        "unit": "USD/oz",
-        "source": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com/quote/GC%3DF",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "world_gold_usd_oz"
-      },
       {
         "date": "2026-08-05",
         "bucket": "2026-08-05",
@@ -3818,6 +3830,17 @@
         "source_quality": "AUTO",
         "source_note": null,
         "forecast_definition_id": "world_gold_usd_oz"
+      },
+      {
+        "date": "2026-12-23",
+        "bucket": "2026-12-23",
+        "value": 3606.6001,
+        "unit": "USD/oz",
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/GC%3DF",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "world_gold_usd_oz"
       }
     ],
     "credit": [
@@ -3881,17 +3904,6 @@
       }
     ],
     "dxy": [
-      {
-        "date": "2026-08-04",
-        "bucket": "2026-08-04",
-        "value": 99.977,
-        "unit": "điểm",
-        "source": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "dxy_index"
-      },
       {
         "date": "2026-08-05",
         "bucket": "2026-08-05",
@@ -4980,6 +4992,17 @@
         "source_quality": "AUTO",
         "source_note": null,
         "forecast_definition_id": "dxy_index"
+      },
+      {
+        "date": "2026-12-23",
+        "bucket": "2026-12-23",
+        "value": 106.34,
+        "unit": "điểm",
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "dxy_index"
       }
     ],
     "corporate_bond_issuance": [
@@ -5041,10 +5064,10 @@
       {
         "date": "2026-12-31",
         "bucket": "2026-12",
-        "value": 4.0,
+        "value": 10.962,
         "unit": "nghìn tỷ VND",
         "source": "VBMA",
-        "source_url": "https://vbma.org.vn/storage/reports/December2026/07122026%20-%2011122026%20BAO%20CAO%20TUAN%20TTTP.pdf",
+        "source_url": "https://vbma.org.vn/storage/reports/December2026/14122026%20-%2018122026%20BAO%20CAO%20TUAN%20TTTP.pdf",
         "source_quality": "AUTO_VBMA_PDF",
         "source_note": null,
         "forecast_definition_id": null
@@ -5301,6 +5324,17 @@
         "source_quality": "AUTO_VBMA_PDF",
         "source_note": null,
         "forecast_definition_id": null
+      },
+      {
+        "date": "2026-12-18",
+        "bucket": "2026-W51",
+        "value": 398.047,
+        "unit": "nghìn tỷ VND",
+        "source": "VBMA",
+        "source_url": "https://vbma.org.vn/storage/reports/December2026/14122026%20-%2018122026%20BAO%20CAO%20TUAN%20TTTP.pdf",
+        "source_quality": "AUTO_VBMA_PDF",
+        "source_note": null,
+        "forecast_definition_id": null
       }
     ],
     "fed_policy": [
@@ -5340,17 +5374,6 @@
       }
     ],
     "oil_prices": [
-      {
-        "date": "2026-08-04",
-        "bucket": "2026-08-04",
-        "value": 81.0,
-        "unit": "USD/thùng",
-        "source": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com/quote/CL%3DF",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "wti_usd_barrel"
-      },
       {
         "date": "2026-08-05",
         "bucket": "2026-08-05",
@@ -6433,6 +6456,17 @@
         "date": "2026-12-22",
         "bucket": "2026-12-22",
         "value": 81.43,
+        "unit": "USD/thùng",
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/CL%3DF",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "wti_usd_barrel"
+      },
+      {
+        "date": "2026-12-23",
+        "bucket": "2026-12-23",
+        "value": 83.79,
         "unit": "USD/thùng",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/CL%3DF",
@@ -7699,7 +7733,7 @@
         "value": 3.14,
         "unit": "% YoY",
         "source": "NSO",
-        "source_url": "https://www.nso.gov.vn/bai-top/2026/12/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2026/",
+        "source_url": "https://www.nso.gov.vn/tin-tuc-thong-ke/2026/12/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2026/",
         "source_quality": "AUTO_NSO_PARSE",
         "source_note": null,
         "forecast_definition_id": "cpi_headline_yoy"
@@ -7789,7 +7823,7 @@
         "value": 15.0,
         "unit": "% YoY",
         "source": "NSO",
-        "source_url": "https://www.nso.gov.vn/bai-top/2026/12/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2026/",
+        "source_url": "https://www.nso.gov.vn/tin-tuc-thong-ke/2026/12/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2026/",
         "source_quality": "AUTO_NSO_PARSE",
         "source_note": null,
         "forecast_definition_id": "iip_ytd_yoy"
@@ -7992,7 +8026,7 @@
         "value": 58.11,
         "unit": "tỷ USD (lũy kế kỳ báo cáo)",
         "source": "NSO",
-        "source_url": "https://www.nso.gov.vn/bai-top/2026/12/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2026/",
+        "source_url": "https://www.nso.gov.vn/tin-tuc-thong-ke/2026/12/mot-so-net-chinh-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2026/",
         "source_quality": "AUTO_NSO_PARSE",
         "source_note": null,
         "forecast_definition_id": "fdi_registered_ytd"
