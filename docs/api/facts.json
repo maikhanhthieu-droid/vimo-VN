@@ -1,8 +1,8 @@
 {
   "schema_version": "vimo.facts.v1",
   "producer": "maikhanhthieu-droid/vimo-VN",
-  "generated_at": "2026-12-24T06:27:33.703537+00:00",
-  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25T06:35:08.211188+00:00",
+  "as_of": "2026-12-25",
   "facts": [
     {
       "id": "interbank_rate",
@@ -28,10 +28,10 @@
     },
     {
       "id": "fx_market_usd_vnd",
-      "value": 26045.31,
+      "value": 25987.81,
       "unit": "VND/USD",
       "definition": "Tỷ giá USD sang VND từ API thị trường.",
-      "as_of": "Thu, 24 Dec 2026 00:02:31 +0000",
+      "as_of": "Fri, 25 Dec 2026 00:02:31 +0000",
       "source": "Open ER API",
       "source_url": "https://open.er-api.com/",
       "source_quality": "AUTO",
@@ -39,10 +39,10 @@
     },
     {
       "id": "stock_market",
-      "value": 1583.99,
+      "value": 1572.19,
       "unit": "điểm",
       "definition": "Chỉ số VN-Index.",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "source": "Vietcap",
       "source_url": "https://trading.vietcap.com.vn/",
       "source_quality": "AUTO",
@@ -61,7 +61,7 @@
     },
     {
       "id": "gold_world",
-      "value": 3669.8,
+      "value": 3646.7,
       "unit": "USD/oz",
       "definition": "Giá vàng giao ngay quốc tế.",
       "as_of": "2026-12-24",
@@ -105,7 +105,7 @@
     },
     {
       "id": "dxy",
-      "value": 106.231,
+      "value": 106.06,
       "unit": "điểm",
       "definition": "US Dollar Index.",
       "as_of": "2026-12-24",
@@ -160,7 +160,7 @@
     },
     {
       "id": "oil_prices",
-      "value": 80.6,
+      "value": 80.93,
       "unit": "USD/thùng",
       "definition": "Giá dầu WTI.",
       "as_of": "2026-12-24",
@@ -185,7 +185,7 @@
       "value": 5.028,
       "unit": "%",
       "definition": "Lợi suất trái phiếu chính phủ Mỹ 10 năm.",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX",
       "source_quality": "AUTO",
