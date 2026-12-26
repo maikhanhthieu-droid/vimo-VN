@@ -288,17 +288,6 @@
     ],
     "fx_market_usd_vnd": [
       {
-        "date": "2026-09-16",
-        "bucket": "2026-09-16",
-        "value": 25904.22,
-        "unit": "VND/USD",
-        "source": "Open ER API",
-        "source_url": "https://open.er-api.com/",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "market_vnd_usd"
-      },
-      {
         "date": "2026-09-17",
         "bucket": "2026-09-17",
         "value": 25960.35,
@@ -1380,6 +1369,17 @@
         "date": "2026-12-25",
         "bucket": "2026-12-25",
         "value": 25987.81,
+        "unit": "VND/USD",
+        "source": "Open ER API",
+        "source_url": "https://open.er-api.com/",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "market_vnd_usd"
+      },
+      {
+        "date": "2026-12-26",
+        "bucket": "2026-12-26",
+        "value": 25963.44,
         "unit": "VND/USD",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/",
@@ -2481,7 +2481,7 @@
       {
         "date": "2026-12-25",
         "bucket": "2026-12-25",
-        "value": 1572.19,
+        "value": 1573.14,
         "unit": "điểm",
         "source": "Vietcap",
         "source_url": "https://trading.vietcap.com.vn/",

@@ -248,16 +248,16 @@
     "key": "fx_market_usd_vnd",
     "name_vi": "USD/VND thị trường",
     "current": {
-      "value": 25987.81,
+      "value": 25963.44,
       "unit": "VND/USD",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "source": "Open ER API",
       "source_url": "https://open.er-api.com/"
     },
     "previous": {
-      "date": "2026-12-24",
-      "bucket": "2026-12-24",
-      "value": 26045.31,
+      "date": "2026-12-25",
+      "bucket": "2026-12-25",
+      "value": 25987.81,
       "unit": "VND/USD",
       "source": "Open ER API",
       "source_url": "https://open.er-api.com/",
@@ -266,31 +266,31 @@
       "forecast_definition_id": "market_vnd_usd"
     },
     "change": {
-      "absolute": -57.5,
-      "percent": -0.2208,
+      "absolute": -24.37,
+      "percent": -0.0938,
       "direction": "down"
     },
     "forecast_1m": {
-      "value": 25890.0,
-      "low": 25371.0,
-      "high": 26410.0,
-      "as_of": "2027-01-25",
+      "value": 25683.0,
+      "low": 25164.0,
+      "high": 26203.0,
+      "as_of": "2027-01-26",
       "probability_bands": [
         {
-          "low": 25371.0,
-          "high": 25717.0,
+          "low": 25164.0,
+          "high": 25510.0,
           "probability": 31.3,
           "rank": 2
         },
         {
-          "low": 25717.0,
-          "high": 26064.0,
+          "low": 25510.0,
+          "high": 25857.0,
           "probability": 37.4,
           "rank": 1
         },
         {
-          "low": 26064.0,
-          "high": 26410.0,
+          "low": 25857.0,
+          "high": 26203.0,
           "probability": 31.3,
           "rank": 3
         }
@@ -301,26 +301,26 @@
       "probability_calibrated": false
     },
     "forecast_3m": {
-      "value": 25783.0,
-      "low": 24952.0,
-      "high": 26615.0,
-      "as_of": "2027-03-25",
+      "value": 25375.0,
+      "low": 24544.0,
+      "high": 26206.0,
+      "as_of": "2027-03-26",
       "probability_bands": [
         {
-          "low": 24952.0,
-          "high": 25506.0,
+          "low": 24544.0,
+          "high": 25098.0,
           "probability": 31.3,
           "rank": 2
         },
         {
-          "low": 25506.0,
-          "high": 26061.0,
+          "low": 25098.0,
+          "high": 25652.0,
           "probability": 37.4,
           "rank": 1
         },
         {
-          "low": 26061.0,
-          "high": 26615.0,
+          "low": 25652.0,
+          "high": 26206.0,
           "probability": 31.3,
           "rank": 3
         }
@@ -337,18 +337,18 @@
         "input_provider": "Open ER API",
         "source_kind": "local_observed_history",
         "source_url": "https://open.er-api.com/",
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "forecast_1m": {
-          "value": 25890.0,
-          "low": 25371.0,
-          "high": 26410.0,
-          "as_of": "2027-01-25"
+          "value": 25683.0,
+          "low": 25164.0,
+          "high": 26203.0,
+          "as_of": "2027-01-26"
         },
         "forecast_3m": {
-          "value": 25783.0,
-          "low": 24952.0,
-          "high": 26615.0,
-          "as_of": "2027-03-25"
+          "value": 25375.0,
+          "low": 24544.0,
+          "high": 26206.0,
+          "as_of": "2027-03-26"
         },
         "observations": 6,
         "span_days": 5,
@@ -360,7 +360,7 @@
     "gemini_assisted": false,
     "gemini_input_id": null,
     "gemini_grounding_status": null,
-    "reason_short": "Giá trị giảm 57.5 VND/USD so với kỳ 2026-12-24. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+    "reason_short": "Giá trị giảm 24.37 VND/USD so với kỳ 2026-12-25. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
     "ai_context_unverified": null,
     "confidence": "LOW",
     "method": "Kịch bản xu hướng giảm chấn từ 6 kỳ quan sát cùng đơn vị; không phải dự báo nguồn hay số liệu chính thức.",
@@ -371,7 +371,7 @@
     "key": "stock_market",
     "name_vi": "VN-Index",
     "current": {
-      "value": 1572.19,
+      "value": 1573.14,
       "unit": "điểm",
       "date": "2026-12-25",
       "source": "Vietcap",
@@ -389,31 +389,31 @@
       "forecast_definition_id": "vnindex_close"
     },
     "change": {
-      "absolute": -11.8,
-      "percent": -0.745,
+      "absolute": -10.85,
+      "percent": -0.685,
       "direction": "down"
     },
     "forecast_1m": {
-      "value": 1564.0,
-      "low": 1509.0,
-      "high": 1622.0,
+      "value": 1565.0,
+      "low": 1510.0,
+      "high": 1623.0,
       "as_of": "2027-01-25",
       "probability_bands": [
         {
-          "low": 1509.0,
-          "high": 1547.0,
+          "low": 1510.0,
+          "high": 1548.0,
           "probability": 31.0,
           "rank": 2
         },
         {
-          "low": 1547.0,
-          "high": 1584.0,
+          "low": 1548.0,
+          "high": 1585.0,
           "probability": 38.3,
           "rank": 1
         },
         {
-          "low": 1584.0,
-          "high": 1622.0,
+          "low": 1585.0,
+          "high": 1623.0,
           "probability": 30.7,
           "rank": 3
         }
@@ -424,26 +424,26 @@
       "probability_calibrated": false
     },
     "forecast_3m": {
-      "value": 1559.0,
-      "low": 1464.0,
-      "high": 1660.0,
+      "value": 1560.0,
+      "low": 1465.0,
+      "high": 1661.0,
       "as_of": "2027-03-25",
       "probability_bands": [
         {
-          "low": 1464.0,
-          "high": 1529.0,
+          "low": 1465.0,
+          "high": 1530.0,
           "probability": 30.5,
           "rank": 2
         },
         {
-          "low": 1529.0,
-          "high": 1595.0,
+          "low": 1530.0,
+          "high": 1596.0,
           "probability": 39.3,
           "rank": 1
         },
         {
-          "low": 1595.0,
-          "high": 1660.0,
+          "low": 1596.0,
+          "high": 1661.0,
           "probability": 30.2,
           "rank": 3
         }
@@ -460,19 +460,19 @@
         "source_kind": "observed_history",
         "source_url": "https://trading.vietcap.com.vn/",
         "as_of": "2026-12-25",
-        "fetched_at": "2026-12-25T06:35:08.211188+00:00",
+        "fetched_at": "2026-12-26T06:19:34.294081+00:00",
         "cache_status": "live",
         "cache_age_days": 0,
         "forecast_1m": {
-          "value": 1564.0,
-          "low": 1509.0,
-          "high": 1622.0,
+          "value": 1565.0,
+          "low": 1510.0,
+          "high": 1623.0,
           "as_of": "2027-01-25"
         },
         "forecast_3m": {
-          "value": 1559.0,
-          "low": 1464.0,
-          "high": 1660.0,
+          "value": 1560.0,
+          "low": 1465.0,
+          "high": 1661.0,
           "as_of": "2027-03-25"
         },
         "observations": 180,
@@ -485,7 +485,7 @@
     "gemini_assisted": false,
     "gemini_input_id": null,
     "gemini_grounding_status": null,
-    "reason_short": "Giá trị giảm 11.8 điểm so với kỳ 2026-12-24. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
+    "reason_short": "Giá trị giảm 10.85 điểm so với kỳ 2026-12-24. Đây là biến động quan sát được; nguyên nhân cụ thể chờ Gemini xác minh nguồn.",
     "ai_context_unverified": null,
     "confidence": "LOW",
     "method": "Ngoại suy giảm chấn từ một nguồn API có lịch sử đủ dài; chưa có nguồn độc lập để xác nhận.",
@@ -1302,7 +1302,7 @@
         "method": "EIA Short-Term Energy Outlook monthly projection.",
         "official": true,
         "credential_mode": "shared_demo",
-        "cache_age_days": 7
+        "cache_age_days": 8
       }
     ],
     "forecast_warning": "NGHI NGỜ: chỉ có một nguồn API; không phải dự báo đồng thuận.",

@@ -1,7 +1,7 @@
 {
   "schema_version": "vimo.facts.v1",
   "producer": "maikhanhthieu-droid/vimo-VN",
-  "generated_at": "2026-12-25T06:35:08.211188+00:00",
+  "generated_at": "2026-12-26T06:19:34.294081+00:00",
   "as_of": "2026-12-25",
   "facts": [
     {
@@ -28,10 +28,10 @@
     },
     {
       "id": "fx_market_usd_vnd",
-      "value": 25987.81,
+      "value": 25963.44,
       "unit": "VND/USD",
       "definition": "Tỷ giá USD sang VND từ API thị trường.",
-      "as_of": "Fri, 25 Dec 2026 00:02:31 +0000",
+      "as_of": "Sat, 26 Dec 2026 00:02:31 +0000",
       "source": "Open ER API",
       "source_url": "https://open.er-api.com/",
       "source_quality": "AUTO",
@@ -39,7 +39,7 @@
     },
     {
       "id": "stock_market",
-      "value": 1572.19,
+      "value": 1573.14,
       "unit": "điểm",
       "definition": "Chỉ số VN-Index.",
       "as_of": "2026-12-25",

@@ -724,10 +724,10 @@
           },
           {
             "date": "2026-12-25",
-            "value": 1572.21
+            "value": 1573.14
           }
         ],
-        "fetched_at": "2026-12-25T06:35:08.211188+00:00",
+        "fetched_at": "2026-12-26T06:19:34.294081+00:00",
         "cache_status": "live"
       }
     ],
@@ -760,7 +760,7 @@
         "method": "EIA Short-Term Energy Outlook monthly projection.",
         "official": true,
         "credential_mode": "shared_demo",
-        "cache_age_days": 7
+        "cache_age_days": 8
       }
     ]
   },
@@ -807,5 +807,5 @@
       "credential_mode": "shared_demo"
     }
   ],
-  "generated_at": "2026-12-25T06:35:08.211188+00:00"
+  "generated_at": "2026-12-26T06:19:34.294081+00:00"
 }
