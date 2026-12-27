@@ -728,7 +728,8 @@
           }
         ],
         "fetched_at": "2026-12-26T06:19:34.294081+00:00",
-        "cache_status": "live"
+        "cache_status": "stale",
+        "cache_age_days": 0
       }
     ],
     "gold_world": [],
@@ -760,7 +761,7 @@
         "method": "EIA Short-Term Energy Outlook monthly projection.",
         "official": true,
         "credential_mode": "shared_demo",
-        "cache_age_days": 8
+        "cache_age_days": 9
       }
     ]
   },
@@ -780,11 +781,13 @@
     },
     {
       "provider": "Vietcap",
-      "status": "ok",
+      "status": "stale_cache",
       "series": [
         "stock_market"
       ],
-      "errors": {},
+      "errors": {
+        "stock_market": "HTTP_400"
+      },
       "key_required": false
     },
     {
@@ -807,5 +810,5 @@
       "credential_mode": "shared_demo"
     }
   ],
-  "generated_at": "2026-12-26T06:19:34.294081+00:00"
+  "generated_at": "2026-12-27T06:07:36.618645+00:00"
 }
