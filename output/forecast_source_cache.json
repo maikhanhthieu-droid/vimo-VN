@@ -7,10 +7,6 @@
         "source_url": "https://trading.vietcap.com.vn/",
         "points": [
           {
-            "date": "2026-04-14",
-            "value": 1775.65
-          },
-          {
             "date": "2026-04-15",
             "value": 1800.65
           },
@@ -724,10 +720,14 @@
           },
           {
             "date": "2026-12-30",
-            "value": 1571.42
+            "value": 1574.46
+          },
+          {
+            "date": "2026-12-31",
+            "value": 1579.68
           }
         ],
-        "fetched_at": "2026-12-30T06:54:48.839926+00:00",
+        "fetched_at": "2026-12-31T06:56:52.083942+00:00",
         "cache_status": "live"
       }
     ],
@@ -760,7 +760,7 @@
         "method": "EIA Short-Term Energy Outlook monthly projection.",
         "official": true,
         "credential_mode": "shared_demo",
-        "cache_age_days": 12
+        "cache_age_days": 13
       }
     ]
   },
@@ -807,5 +807,5 @@
       "credential_mode": "shared_demo"
     }
   ],
-  "generated_at": "2026-12-30T06:54:48.839926+00:00"
+  "generated_at": "2026-12-31T06:56:52.083942+00:00"
 }

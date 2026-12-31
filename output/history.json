@@ -299,17 +299,6 @@
     ],
     "fx_market_usd_vnd": [
       {
-        "date": "2026-09-21",
-        "bucket": "2026-09-21",
-        "value": 25994.94,
-        "unit": "VND/USD",
-        "source": "Open ER API",
-        "source_url": "https://open.er-api.com/",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "market_vnd_usd"
-      },
-      {
         "date": "2026-09-22",
         "bucket": "2026-09-22",
         "value": 25969.65,
@@ -1397,20 +1386,20 @@
         "source_quality": "AUTO",
         "source_note": null,
         "forecast_definition_id": "market_vnd_usd"
+      },
+      {
+        "date": "2026-12-31",
+        "bucket": "2026-12-31",
+        "value": 25947.58,
+        "unit": "VND/USD",
+        "source": "Open ER API",
+        "source_url": "https://open.er-api.com/",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "market_vnd_usd"
       }
     ],
     "stock_market": [
-      {
-        "date": "2026-08-05",
-        "bucket": "2026-08-05",
-        "value": 1786.52,
-        "unit": "điểm",
-        "source": "Vietcap",
-        "source_url": "https://trading.vietcap.com.vn/",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "vnindex_close"
-      },
       {
         "date": "2026-08-06",
         "bucket": "2026-08-06",
@@ -2493,6 +2482,17 @@
         "date": "2026-12-30",
         "bucket": "2026-12-30",
         "value": 1570.55,
+        "unit": "điểm",
+        "source": "Vietcap",
+        "source_url": "https://trading.vietcap.com.vn/",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "vnindex_close"
+      },
+      {
+        "date": "2026-12-31",
+        "bucket": "2026-12-31",
+        "value": 1579.54,
         "unit": "điểm",
         "source": "Vietcap",
         "source_url": "https://trading.vietcap.com.vn/",
@@ -3929,17 +3929,6 @@
     ],
     "dxy": [
       {
-        "date": "2026-08-11",
-        "bucket": "2026-08-11",
-        "value": 99.812,
-        "unit": "điểm",
-        "source": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "dxy_index"
-      },
-      {
         "date": "2026-08-12",
         "bucket": "2026-08-12",
         "value": 99.858,
@@ -5021,6 +5010,17 @@
         "date": "2026-12-30",
         "bucket": "2026-12-30",
         "value": 106.773,
+        "unit": "điểm",
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "dxy_index"
+      },
+      {
+        "date": "2026-12-31",
+        "bucket": "2026-12-31",
+        "value": 107.032,
         "unit": "điểm",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
@@ -6525,17 +6525,6 @@
     ],
     "us_10y_yield": [
       {
-        "date": "2026-08-03",
-        "bucket": "2026-08-03",
-        "value": 4.686,
-        "unit": "%",
-        "source": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com/quote/%5ETNX",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "us_treasury_10y_yield"
-      },
-      {
         "date": "2026-08-04",
         "bucket": "2026-08-04",
         "value": 4.627,
@@ -7617,6 +7606,17 @@
         "date": "2026-12-29",
         "bucket": "2026-12-29",
         "value": 5.064,
+        "unit": "%",
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/%5ETNX",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "us_treasury_10y_yield"
+      },
+      {
+        "date": "2026-12-30",
+        "bucket": "2026-12-30",
+        "value": 5.056,
         "unit": "%",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/%5ETNX",
