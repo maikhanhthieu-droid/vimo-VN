@@ -299,17 +299,6 @@
     ],
     "fx_market_usd_vnd": [
       {
-        "date": "2026-09-22",
-        "bucket": "2026-09-22",
-        "value": 25969.65,
-        "unit": "VND/USD",
-        "source": "Open ER API",
-        "source_url": "https://open.er-api.com/",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "market_vnd_usd"
-      },
-      {
         "date": "2026-09-23",
         "bucket": "2026-09-23",
         "value": 25971.63,
@@ -1391,6 +1380,17 @@
         "date": "2026-12-31",
         "bucket": "2026-12-31",
         "value": 25947.58,
+        "unit": "VND/USD",
+        "source": "Open ER API",
+        "source_url": "https://open.er-api.com/",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "market_vnd_usd"
+      },
+      {
+        "date": "2027-01-01",
+        "bucket": "2027-01-01",
+        "value": 26007.24,
         "unit": "VND/USD",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/",
@@ -2492,7 +2492,7 @@
       {
         "date": "2026-12-31",
         "bucket": "2026-12-31",
-        "value": 1579.54,
+        "value": 1579.95,
         "unit": "điểm",
         "source": "Vietcap",
         "source_url": "https://trading.vietcap.com.vn/",
@@ -5020,7 +5020,7 @@
       {
         "date": "2026-12-31",
         "bucket": "2026-12-31",
-        "value": 107.032,
+        "value": 107.44,
         "unit": "điểm",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
@@ -6525,17 +6525,6 @@
     ],
     "us_10y_yield": [
       {
-        "date": "2026-08-04",
-        "bucket": "2026-08-04",
-        "value": 4.627,
-        "unit": "%",
-        "source": "Yahoo Finance",
-        "source_url": "https://finance.yahoo.com/quote/%5ETNX",
-        "source_quality": "AUTO",
-        "source_note": null,
-        "forecast_definition_id": "us_treasury_10y_yield"
-      },
-      {
         "date": "2026-08-05",
         "bucket": "2026-08-05",
         "value": 4.617,
@@ -7617,6 +7606,17 @@
         "date": "2026-12-30",
         "bucket": "2026-12-30",
         "value": 5.056,
+        "unit": "%",
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/%5ETNX",
+        "source_quality": "AUTO",
+        "source_note": null,
+        "forecast_definition_id": "us_treasury_10y_yield"
+      },
+      {
+        "date": "2026-12-31",
+        "bucket": "2026-12-31",
+        "value": 5.2,
         "unit": "%",
         "source": "Yahoo Finance",
         "source_url": "https://finance.yahoo.com/quote/%5ETNX",

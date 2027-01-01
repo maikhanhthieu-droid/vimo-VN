@@ -1,7 +1,7 @@
 {
   "schema_version": "vimo.facts.v1",
   "producer": "maikhanhthieu-droid/vimo-VN",
-  "generated_at": "2026-12-31T06:56:52.083942+00:00",
+  "generated_at": "2027-01-01T07:20:28.217588+00:00",
   "as_of": "2026-12-31",
   "facts": [
     {
@@ -28,10 +28,10 @@
     },
     {
       "id": "fx_market_usd_vnd",
-      "value": 25947.58,
+      "value": 26007.24,
       "unit": "VND/USD",
       "definition": "Tỷ giá USD sang VND từ API thị trường.",
-      "as_of": "Thu, 31 Dec 2026 00:02:31 +0000",
+      "as_of": "Fri, 01 Jan 2027 00:02:31 +0000",
       "source": "Open ER API",
       "source_url": "https://open.er-api.com/",
       "source_quality": "AUTO",
@@ -39,7 +39,7 @@
     },
     {
       "id": "stock_market",
-      "value": 1579.54,
+      "value": 1579.95,
       "unit": "điểm",
       "definition": "Chỉ số VN-Index.",
       "as_of": "2026-12-31",
@@ -94,7 +94,7 @@
     },
     {
       "id": "dxy",
-      "value": 107.032,
+      "value": 107.44,
       "unit": "điểm",
       "definition": "US Dollar Index.",
       "as_of": "2026-12-31",
@@ -160,10 +160,10 @@
     },
     {
       "id": "us_10y_yield",
-      "value": 5.056,
+      "value": 5.2,
       "unit": "%",
       "definition": "Lợi suất trái phiếu chính phủ Mỹ 10 năm.",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX",
       "source_quality": "AUTO",
