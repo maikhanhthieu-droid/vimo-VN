@@ -727,7 +727,7 @@
             "value": 1579.95
           }
         ],
-        "fetched_at": "2027-01-01T07:20:28.217588+00:00",
+        "fetched_at": "2027-01-02T06:51:14.629018+00:00",
         "cache_status": "live"
       }
     ],
@@ -760,7 +760,7 @@
         "method": "EIA Short-Term Energy Outlook monthly projection.",
         "official": true,
         "credential_mode": "shared_demo",
-        "cache_age_days": 14
+        "cache_age_days": 15
       }
     ]
   },
@@ -807,5 +807,5 @@
       "credential_mode": "shared_demo"
     }
   ],
-  "generated_at": "2027-01-01T07:20:28.217588+00:00"
+  "generated_at": "2027-01-02T06:51:14.629018+00:00"
 }

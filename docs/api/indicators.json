@@ -37,7 +37,7 @@
     "id": "fx_market_usd_vnd",
     "group": "financial",
     "name": "USD/VND thị trường",
-    "value": 26007.24,
+    "value": 25986.9,
     "unit": "VND/USD",
     "change_label": "daily · AUTO · OK",
     "direction": "flat",
@@ -48,7 +48,7 @@
     "schedule": "daily",
     "health": "OK",
     "vip": false,
-    "updated_at": "Fri, 01 Jan 2027 00:02:31 +0000"
+    "updated_at": "Sat, 02 Jan 2027 00:02:31 +0000"
   },
   {
     "id": "stock_market",

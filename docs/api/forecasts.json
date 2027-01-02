@@ -1,8 +1,8 @@
 {
   "schema_version": "vimo.forecasts.v1",
   "producer": "maikhanhthieu-droid/vimo-VN",
-  "generated_at": "2027-01-01T07:20:28.217588+00:00",
-  "as_of": "2027-01-01",
+  "generated_at": "2027-01-02T06:51:14.629018+00:00",
+  "as_of": "2027-01-02",
   "status": "ok",
   "horizons": [
     "1_month",
@@ -220,33 +220,33 @@
     {
       "id": "fx_market_usd_vnd",
       "current": {
-        "value": 26007.24,
+        "value": 25986.9,
         "unit": "VND/USD",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "source": "Open ER API",
         "source_url": "https://open.er-api.com/"
       },
       "forecast_1m": {
-        "value": 26146.0,
-        "low": 25626.0,
-        "high": 26666.0,
-        "as_of": "2027-02-01",
+        "value": 26186.0,
+        "low": 25667.0,
+        "high": 26706.0,
+        "as_of": "2027-02-02",
         "probability_bands": [
           {
-            "low": 25626.0,
-            "high": 25973.0,
+            "low": 25667.0,
+            "high": 26013.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 25973.0,
-            "high": 26319.0,
+            "low": 26013.0,
+            "high": 26360.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 26319.0,
-            "high": 26666.0,
+            "low": 26360.0,
+            "high": 26706.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -257,26 +257,26 @@
         "probability_calibrated": false
       },
       "forecast_3m": {
-        "value": 26298.0,
-        "low": 25466.0,
-        "high": 27131.0,
-        "as_of": "2027-04-01",
+        "value": 26406.0,
+        "low": 25574.0,
+        "high": 27237.0,
+        "as_of": "2027-04-02",
         "probability_bands": [
           {
-            "low": 25466.0,
-            "high": 26021.0,
+            "low": 25574.0,
+            "high": 26128.0,
             "probability": 31.3,
             "rank": 2
           },
           {
-            "low": 26021.0,
-            "high": 26576.0,
+            "low": 26128.0,
+            "high": 26683.0,
             "probability": 37.4,
             "rank": 1
           },
           {
-            "low": 26576.0,
-            "high": 27131.0,
+            "low": 26683.0,
+            "high": 27237.0,
             "probability": 31.3,
             "rank": 3
           }
@@ -296,18 +296,18 @@
           "input_provider": "Open ER API",
           "source_kind": "local_observed_history",
           "source_url": "https://open.er-api.com/",
-          "as_of": "2027-01-01",
+          "as_of": "2027-01-02",
           "forecast_1m": {
-            "value": 26146.0,
-            "low": 25626.0,
-            "high": 26666.0,
-            "as_of": "2027-02-01"
+            "value": 26186.0,
+            "low": 25667.0,
+            "high": 26706.0,
+            "as_of": "2027-02-02"
           },
           "forecast_3m": {
-            "value": 26298.0,
-            "low": 25466.0,
-            "high": 27131.0,
-            "as_of": "2027-04-01"
+            "value": 26406.0,
+            "low": 25574.0,
+            "high": 27237.0,
+            "as_of": "2027-04-02"
           },
           "observations": 6,
           "span_days": 5,
@@ -400,7 +400,7 @@
           "source_kind": "observed_history",
           "source_url": "https://trading.vietcap.com.vn/",
           "as_of": "2026-12-31",
-          "fetched_at": "2027-01-01T07:20:28.217588+00:00",
+          "fetched_at": "2027-01-02T06:51:14.629018+00:00",
           "cache_status": "live",
           "cache_age_days": 0,
           "forecast_1m": {
@@ -536,7 +536,7 @@
       "current": {
         "value": null,
         "unit": "USD/oz",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "source": "Metals.live",
         "source_url": "https://api.metals.live/"
       },
@@ -769,7 +769,7 @@
       "current": {
         "value": null,
         "unit": "USD/thùng",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "source": "Stooq",
         "source_url": "https://stooq.com/"
       },
